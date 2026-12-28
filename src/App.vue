@@ -12,6 +12,7 @@
         <router-link to="/crafting">制作配方</router-link>
         <router-link to="/collect">旧梦图鉴</router-link>
         <router-link to="/mapshop">地图商城</router-link>
+        <router-link to="/about">关于我们</router-link>
         <router-link to="/register">注册</router-link>
       </nav>
     </header>

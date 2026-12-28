@@ -13,6 +13,7 @@ const routes = [
   { path: '/skill', name: 'skill', component: () => import('../views/Skill.vue') },
   { path: '/gathering', name: 'gathering', component: () => import('../views/Gathering.vue') },
   { path: '/crafting', name: 'crafting', component: () => import('../views/Crafting.vue') },
+  { path: '/about', name: 'about', component: () => import('../views/About.vue') },
 ]
 
 const router = createRouter({

@@ -6,7 +6,7 @@
       <div class="hero-bg" :style="{ backgroundImage: `url('/img/${bgs[bgIndex].name}')` }" :key="bgIndex"></div>
       <div class="hero-inner">
         <h1 class="hero-title">旧梦魔力 <span class="glow">怀旧服</span></h1>
-        <p class="hero-sub">魔力宝贝 · 异世界的勇者，欢迎回家</p>
+        <p class="hero-sub">魔力宝贝 · 异世界的勇者，欢迎回家 · 经典怀旧 · 全资料开放</p>
         <div class="hero-btns">
           <el-button type="primary" size="large" round @click="download">⬇ 下载登录器</el-button>
           <el-button size="large" round class="ghost" @click="$router.push('/register')">注册账号</el-button>
@@ -32,7 +32,6 @@
         </el-col>
       </el-row>
     </section>
-
     <!-- 资料库入口 -->
     <section class="block">
       <h2 class="block-title">资料库</h2>
@@ -70,24 +69,33 @@ onMounted(() => { timer = setInterval(() => { bgIndex.value = (bgIndex.value + 1
 onBeforeUnmount(() => { clearInterval(timer) })
 
 const features = [
-  { icon: '🧭', title: '自动寻路', desc: '按 F7 打开地图导航，输入坐标即可出发。' },
-  { icon: '⚖️', title: '离线摆摊', desc: '摆好摊位即可下线，成交后自动结算。' },
-  { icon: '⚔️', title: '自动战斗', desc: '随贵族等级解锁自动遇敌与满怪遇敌。' },
+  { icon: '🧭', title: '自动寻路', desc: '按 F7 打开地图导航，输入坐标即可出发，赶路不再枯燥。' },
+  { icon: '⚖️', title: '离线摆摊', desc: '摆好摊位即可下线，成交后自动结算，睡觉也能赚金。' },
+  { icon: '⚔️', title: '自动战斗', desc: '随贵族等级解锁自动遇敌与满怪遇敌，挂机刷怪更省心。' },
+  { icon: '📈', title: '经验加成', desc: '全服经验加成，节奏紧凑，老玩家也能快速回归。' },
+  { icon: '🤝', title: '自由交易', desc: '摆摊自由买卖，物价由玩家共同决定，经济系统开放。' },
+  { icon: '🛡️', title: '不卖数值', desc: '不卖装备、不卖属性，公平怀旧，靠肝靠练。' },
 ]
 
 // 资料库 6 入口(统一蓝色系, 深浅错开)
 const entries = [
   { label: '任务攻略', route: '/quest', icon: '📜', bg: 'linear-gradient(135deg,#1e40af,#3b82f6)' },
-  { label: '宠物图鉴', route: '/pets', icon: '🐾', bg: 'linear-gradient(135deg,#0e7490,#22d3ee)' },
+  { label: '宠物图鉴', route: '/pet', icon: '🐾', bg: 'linear-gradient(135deg,#0e7490,#22d3ee)' },
   { label: '装备图鉴', route: '/equip', icon: '⚔️', bg: 'linear-gradient(135deg,#1d4ed8,#60a5fa)' },
   { label: '技能大全', route: '/skill', icon: '✨', bg: 'linear-gradient(135deg,#0369a1,#38bdf8)' },
-  { label: '采集地点', route: '/gather', icon: '⛏️', bg: 'linear-gradient(135deg,#155e75,#2dd4bf)' },
-  { label: '制作配方', route: '/craft', icon: '🔧', bg: 'linear-gradient(135deg,#312e81,#6366f1)' },
+  { label: '采集地点', route: '/gathering', icon: '⛏️', bg: 'linear-gradient(135deg,#155e75,#2dd4bf)' },
+  { label: '制作配方', route: '/crafting', icon: '🔧', bg: 'linear-gradient(135deg,#312e81,#6366f1)' },
 ]
 
 function download() {
-  // 改成你自己的登录器下载地址
-  window.open('https://你的域名/api/download/client', '_blank')
+  // TODO: 改成你自己的登录器下载地址（目前是占位链接，点了会报错）
+  // 建议: 把登录器放在 宝塔/Cgmsv 或 Cloudflare R2，然后填真实 URL
+  const url = 'https://你的域名/download/launcher.exe'
+  if (url.includes('你的域名')) {
+    alert('登录器下载地址还没配置，请找站长获取')
+    return
+  }
+  window.open(url, '_blank')
 }
 </script>
 

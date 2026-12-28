@@ -51,7 +51,7 @@
 </template>
 
 <script setup>
-const qq = 'XXXXXXXX' // 改成你的 QQ 群号
+const qq = '324431885' // QQ 群号
 
 const features = [
   { icon: '🧭', title: '自动寻路', desc: '按 F7 打开地图导航，输入坐标即可出发。' },

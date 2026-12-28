@@ -88,14 +88,8 @@ const entries = [
 ]
 
 function download() {
-  // TODO: 改成你自己的登录器下载地址（目前是占位链接，点了会报错）
-  // 建议: 把登录器放在 宝塔/Cgmsv 或 Cloudflare R2，然后填真实 URL
-  const url = 'https://你的域名/download/launcher.exe'
-  if (url.includes('你的域名')) {
-    alert('登录器下载地址还没配置，请找站长获取')
-    return
-  }
-  window.open(url, '_blank')
+  // 登录器下载地址(jmmoli 官网下载页)
+  window.open('https://www.jmmoli.icu/download/', '_blank')
 }
 </script>
 

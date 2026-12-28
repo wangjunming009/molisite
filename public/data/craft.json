@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "result": "铁剑",
+    "materials": [
+      { "name": "矿石", "count": 3 },
+      { "name": "木柄", "count": 1 }
+    ],
+    "npc": "铁匠·法兰城",
+    "level": 1
+  },
+  {
+    "id": 2,
+    "result": "高级药水",
+    "materials": [
+      { "name": "血草", "count": 2 },
+      { "name": "魔力水", "count": 1 }
+    ],
+    "npc": "炼金术士",
+    "level": 10
+  }
+]

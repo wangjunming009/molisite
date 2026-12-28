@@ -6,6 +6,13 @@ const routes = [
   { path: '/collect', name: 'collect', component: () => import('../views/Collect.vue') },
   { path: '/mapshop', name: 'mapshop', component: () => import('../views/MapShop.vue') },
   { path: '/register', name: 'register', component: () => import('../views/Register.vue') },
+  // 新增的 6 个资料页
+  { path: '/quest', name: 'quest', component: () => import('../views/Quest.vue') },
+  { path: '/pet', name: 'pet', component: () => import('../views/Pet.vue') },
+  { path: '/equip', name: 'equip', component: () => import('../views/Equip.vue') },
+  { path: '/skill', name: 'skill', component: () => import('../views/Skill.vue') },
+  { path: '/gathering', name: 'gathering', component: () => import('../views/Gathering.vue') },
+  { path: '/crafting', name: 'crafting', component: () => import('../views/Crafting.vue') },
 ]
 
 const router = createRouter({

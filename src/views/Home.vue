@@ -97,18 +97,25 @@ function download() {
 /* 整页 */
 .page { min-height: 100vh; }
 
-/* Hero: 你的大图背景, 可切换轮播 */
-.hero { position: relative; color:#fff; text-align:center; padding:90px 20px 100px; overflow:hidden; }
+/* Hero: 整屏大图背景, 可切换轮播 */
+.hero {
+  position: relative; color:#fff; text-align:center; overflow:hidden;
+  /* 铺满整个首屏 */
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  padding: 0 20px;
+}
 .hero-bg {
   position:absolute; inset:0; z-index:0;
   background-size: cover; background-position: center; background-repeat: no-repeat;
   transition: background-image .6s ease;
-  /* 加一层深蓝遮罩让文字更清楚 */
 }
-.hero::before { content:''; position:absolute; inset:0; z-index:0;
-  background: linear-gradient(rgba(8,20,60,.72), rgba(8,20,60,.55)); pointer-events:none;
+/* 深蓝遮罩 + 底部渐隐过渡到下方白底内容 */
+.hero::before { content:''; position:absolute; inset:0; z-index:0; pointer-events:none;
+  background:
+    linear-gradient(to bottom, rgba(8,20,60,.35) 0%, rgba(8,20,60,.5) 55%, rgba(241,245,249,.9) 96%, #f8fafc 100%);
 }
-.hero-inner { position: relative; z-index: 1; }
+.hero-inner { position: relative; z-index: 1; padding: 40px 0; }
 .hero-title {
   font-size: 58px; margin: 0 0 14px; font-weight: 800; letter-spacing: 2px;
   text-shadow: 0 4px 18px rgba(0,0,0,.6);

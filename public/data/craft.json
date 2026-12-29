@@ -1,22 +1,7085 @@
 [
-  {
-    "id": 1,
-    "result": "铁剑",
-    "materials": [
-      { "name": "矿石", "count": 3 },
-      { "name": "木柄", "count": 1 }
-    ],
-    "npc": "铁匠·法兰城",
-    "level": 1
-  },
-  {
-    "id": 2,
-    "result": "高级药水",
-    "materials": [
-      { "name": "血草", "count": 2 },
-      { "name": "魔力水", "count": 1 }
-    ],
-    "npc": "炼金术士",
-    "level": 10
-  }
+ {
+  "id": "460be92749aa6b0c",
+  "name": "白饭",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "神圣米 x5、材料66a8 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/27303.png"
+ },
+ {
+  "id": "9d8a61041d01a72d",
+  "name": "白米炸弹",
+  "job": "炸弹转化",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "材料1c8a x8、材料deae x8、神圣米 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/99511.png"
+ },
+ {
+  "id": "5c594c9ac10f6af3",
+  "name": "宝石试炼铠甲",
+  "job": "造铠",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料d270 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21640.png"
+ },
+ {
+  "id": "bf7e1a4547c8c2cb",
+  "name": "宝石试炼之剑",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料d270 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20036.png"
+ },
+ {
+  "id": "b61e509f87e52978",
+  "name": "保护衣",
+  "job": "制衣服",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x3、材料1c8a x3、鹿皮 x20、材料d3e9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21673.png"
+ },
+ {
+  "id": "c183af0fab4cdb34",
+  "name": "蕃茄酱",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 1 MP",
+  "materials": "蕃茄 x5、材料65c7 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/27122.png"
+ },
+ {
+  "id": "a1085ce46b703515",
+  "name": "蕃茄炸弹",
+  "job": "炸弹转化",
+  "lv": 1,
+  "npc": "耗 1 MP",
+  "materials": "材料1c8a x4、蕃茄 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/99510.png"
+ },
+ {
+  "id": "953257541681c896",
+  "name": "宠物试炼衣",
+  "job": "宠装锻造体验",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "孟宗竹 x20、鹿皮 x20、铜 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21662.png"
+ },
+ {
+  "id": "b8472816c8bedae8",
+  "name": "蛋饭",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x3、鸡蛋 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27313.png"
+ },
+ {
+  "id": "751ced36bfc6032f",
+  "name": "调味酱拌饭",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x10、材料03e1 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27305.png"
+ },
+ {
+  "id": "03e58c7503751197",
+  "name": "短矛",
+  "job": "造枪",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20440.png"
+ },
+ {
+  "id": "d4616d248746de2a",
+  "name": "短杖",
+  "job": "造杖",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20650.png"
+ },
+ {
+  "id": "a8df8643d8ccdaeb",
+  "name": "法兰遗迹蛋糕小馒头",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 15 MP",
+  "materials": "鸡蛋 x10、小麦粉 x4、牛奶 x4、材料40fc x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26756.png"
+ },
+ {
+  "id": "912cc9572298a524",
+  "name": "番茄酱拌饭",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x10、蕃茄酱 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27302.png"
+ },
+ {
+  "id": "134765389381c313",
+  "name": "饭团",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x10、盐 x10、材料5062 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/27300.png"
+ },
+ {
+  "id": "c1b00ad5afcf252e",
+  "name": "攻城枪",
+  "job": "造枪",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、印度轻木 x20、材料9ee4 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/20400.png"
+ },
+ {
+  "id": "72856cbbead4492c",
+  "name": "汉堡",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "汉堡 x10、葡萄干面包 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27308.png"
+ },
+ {
+  "id": "8f6c3f4f81956f2a",
+  "name": "护心甲",
+  "job": "造铠",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20、材料9ee4 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21646.png"
+ },
+ {
+  "id": "634521c6210e5aab",
+  "name": "酱油拌饭",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x10、酱油 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27311.png"
+ },
+ {
+  "id": "2ea665848188b6e7",
+  "name": "阔剑",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、材料9ee4 x3、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20015.png"
+ },
+ {
+  "id": "014359ef79c3b41c",
+  "name": "鹿皮手套",
+  "job": "饰品铸造",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "鹿皮 x20、麻 x20、材料1c8a x1",
+  "img": "https://www.93moli.com.co/assets/img/item/27936.png"
+ },
+ {
+  "id": "07d1a9c4f6a96272",
+  "name": "旅人之服",
+  "job": "制衣服",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x4、鹿皮 x20、印度轻木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21655.png"
+ },
+ {
+  "id": "cbe40f6c25fb6106",
+  "name": "麻布帽",
+  "job": "制帽子",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x2、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21487.png"
+ },
+ {
+  "id": "ef7564c10e94cb43",
+  "name": "马车鞋",
+  "job": "制鞋",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x3、材料1c8a x3、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21814.png"
+ },
+ {
+  "id": "73ae617d71441795",
+  "name": "美乃滋拌饭",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x10、神圣美乃滋 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27309.png"
+ },
+ {
+  "id": "a1a9ae36ea69dc3a",
+  "name": "美乃滋芝麻拌饭",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x3、神圣美乃滋 x3、芝麻娃娃 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/27309.png"
+ },
+ {
+  "id": "00b2083dd4096712",
+  "name": "眠尘晶石",
+  "job": "宠物晶石",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x20、苹果薄荷 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98236.png"
+ },
+ {
+  "id": "9b73e88c17696cc1",
+  "name": "面包",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "小麦粉 x16、牛奶 x10、盐 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/26603.png"
+ },
+ {
+  "id": "9716a0394e204649",
+  "name": "木制大型回力镖",
+  "job": "造投掷武器",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21201.png"
+ },
+ {
+  "id": "0fea8aa048d8724b",
+  "name": "皮颈圈",
+  "job": "宠物项圈",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料1c8a x10、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98156.png"
+ },
+ {
+  "id": "b706df613690c251",
+  "name": "皮靴",
+  "job": "制长靴",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x7、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21878.png"
+ },
+ {
+  "id": "7b80022a7e5889b2",
+  "name": "皮制铃鼓",
+  "job": "饰品铸造",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "鹿皮 x20、印度轻木 x20、材料deae x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26037.png"
+ },
+ {
+  "id": "0deabfe5872869f7",
+  "name": "葡萄干面包",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "小麦粉 x10、牛奶 x5、盐 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/27151.png"
+ },
+ {
+  "id": "09635e86cbe25b35",
+  "name": "起司汉堡",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "汉堡 x10、葡萄干面包 x10、材料d70e x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27306.png"
+ },
+ {
+  "id": "82e6308a91301e63",
+  "name": "青铜回力镖",
+  "job": "造投掷武器",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x7、印度轻木 x20、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21212.png"
+ },
+ {
+  "id": "bb19c11033480a9c",
+  "name": "轻皮袍",
+  "job": "制长袍",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x5、鹿皮 x20、材料d3e9 x4、印度轻木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21701.png"
+ },
+ {
+  "id": "ee6786da1ad9882e",
+  "name": "轻型弓",
+  "job": "造弓",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x3、印度轻木 x20、材料1c8a x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20808.png"
+ },
+ {
+  "id": "1925fe411982ff60",
+  "name": "权杖",
+  "job": "造杖",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x6、印度轻木 x20、材料9ee4 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20694.png"
+ },
+ {
+  "id": "28d0f8d46c5d6ba9",
+  "name": "确认用短剑",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料deae x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20016.png"
+ },
+ {
+  "id": "5c2e4a3a523ef4d9",
+  "name": "软皮甲",
+  "job": "造铠",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x3、印度轻木 x20、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21614.png"
+ },
+ {
+  "id": "74a826cef4358fd1",
+  "name": "软皮靴",
+  "job": "制长靴",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x4、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21864.png"
+ },
+ {
+  "id": "503b63dd7b5702ca",
+  "name": "锐刃小刀",
+  "job": "造小刀",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、材料9ee4 x4、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21079.png"
+ },
+ {
+  "id": "d706e7c25871f006",
+  "name": "神圣美乃滋",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "鸡蛋 x2、材料162f x2、材料40fc x2、盐 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/27325.png"
+ },
+ {
+  "id": "962aec262818f0ff",
+  "name": "生命力回复药（100）",
+  "job": "制药",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "苹果薄荷 x10、柠檬草 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26218.png"
+ },
+ {
+  "id": "d55917754e5a0ac3",
+  "name": "试炼剑",
+  "job": "锻造体验",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "孟宗竹 x20、鹿皮 x20、铜 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20025.png"
+ },
+ {
+  "id": "3bee19d2da1a2005",
+  "name": "试炼衣",
+  "job": "锻造体验",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "孟宗竹 x20、鹿皮 x20、铜 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21662.png"
+ },
+ {
+  "id": "55e8e670cab30e28",
+  "name": "手斧",
+  "job": "造斧",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20217.png"
+ },
+ {
+  "id": "63920faddf75def7",
+  "name": "铁护肩",
+  "job": "宠物装甲",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料1c8a x10、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98171.png"
+ },
+ {
+  "id": "e9a80c115b61e9d8",
+  "name": "铜制头盔",
+  "job": "造头盔",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x3、材料1c8a x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21410.png"
+ },
+ {
+  "id": "7157dd91feff53c7",
+  "name": "威力短弓",
+  "job": "造弓",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x2、材料1c8a x3、印度轻木 x20、材料d3e9 x2、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20809.png"
+ },
+ {
+  "id": "9a7c8efd6e5f3a31",
+  "name": "小餐包",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 10 MP",
+  "materials": "小麦粉 x10、牛奶 x5、盐 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/27152.png"
+ },
+ {
+  "id": "cdb7212b0d751221",
+  "name": "小刀",
+  "job": "造小刀",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21049.png"
+ },
+ {
+  "id": "ef8ad3f156a7321a",
+  "name": "小红领巾",
+  "job": "宠物服装",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x10、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98221.png"
+ },
+ {
+  "id": "3651e7fbe663ba5a",
+  "name": "小铃铛",
+  "job": "宠物饰品",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x20、印度轻木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98196.png"
+ },
+ {
+  "id": "8918bfd6b65ba921",
+  "name": "小型盾",
+  "job": "造盾",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x6、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25026.png"
+ },
+ {
+  "id": "8c02865aa5ff0b41",
+  "name": "小圆盾",
+  "job": "造盾",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x4、材料1c8a x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25008.png"
+ },
+ {
+  "id": "40dca194446c7384",
+  "name": "影之珍珠　LV1",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "4d3887f9a9793ea6",
+  "name": "影之珍珠　LV1",
+  "job": "造盾",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "75d81ea70a6e54f5",
+  "name": "影之珍珠　LV1",
+  "job": "造斧",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "40827ad4b8969140",
+  "name": "影之珍珠　LV1",
+  "job": "造弓",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "ee06f8ceea7cc087",
+  "name": "影之珍珠　LV1",
+  "job": "造铠",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "01c75917eb9b8942",
+  "name": "影之珍珠　LV1",
+  "job": "造枪",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "2f71f487d6f992d3",
+  "name": "影之珍珠　LV1",
+  "job": "造头盔",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "772702ee0317f510",
+  "name": "影之珍珠　LV1",
+  "job": "造投掷武器",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "fd131df5fe929e30",
+  "name": "影之珍珠　LV1",
+  "job": "造小刀",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "ecc291dd5d8f5e9e",
+  "name": "影之珍珠　LV1",
+  "job": "造杖",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "67c945918359f8df",
+  "name": "影之珍珠　LV1",
+  "job": "制帽子",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "ab516e271b2011f4",
+  "name": "影之珍珠　LV1",
+  "job": "制鞋",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "9eec487e3f0db0fa",
+  "name": "影之珍珠　LV1",
+  "job": "制药",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "c2a038a17b9c47c8",
+  "name": "影之珍珠　LV1",
+  "job": "制衣服",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "516ef6d8e9583e23",
+  "name": "影之珍珠　LV1",
+  "job": "制长袍",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "4dc7695339b4a461",
+  "name": "影之珍珠　LV1",
+  "job": "制长靴",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "c5c96f72722f4d46",
+  "name": "影之珍珠　LV1",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "材料2873 x1、材料92e2 x1、材料b6e1 x1、材料61a9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "c522fa606c5053df",
+  "name": "影之珍珠　LV4",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "04f63946adb79240",
+  "name": "影之珍珠　LV4",
+  "job": "造盾",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "a6436e6850a39505",
+  "name": "影之珍珠　LV4",
+  "job": "造斧",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "0e7fa86bc051b2ec",
+  "name": "影之珍珠　LV4",
+  "job": "造弓",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "8373c1abed6aaaa4",
+  "name": "影之珍珠　LV4",
+  "job": "造铠",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "5b63c7e83b10feac",
+  "name": "影之珍珠　LV4",
+  "job": "造枪",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "1a2d78f9b1eaf949",
+  "name": "影之珍珠　LV4",
+  "job": "造头盔",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "aacc6d7e79971f87",
+  "name": "影之珍珠　LV4",
+  "job": "造投掷武器",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "186e776498c32991",
+  "name": "影之珍珠　LV4",
+  "job": "造小刀",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "72d7b8122ac8c5f1",
+  "name": "影之珍珠　LV4",
+  "job": "造杖",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "65ba51d642946471",
+  "name": "影之珍珠　LV4",
+  "job": "制帽子",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "fa1786a19f6db6a5",
+  "name": "影之珍珠　LV4",
+  "job": "制鞋",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "48e096f9dd9033c4",
+  "name": "影之珍珠　LV4",
+  "job": "制药",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "af8c4cf15ad20f89",
+  "name": "影之珍珠　LV4",
+  "job": "制衣服",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "1091135e30fb64f1",
+  "name": "影之珍珠　LV4",
+  "job": "制长袍",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "789b3111cf105a7a",
+  "name": "影之珍珠　LV4",
+  "job": "制长靴",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "b91f6802ed93d302",
+  "name": "影之珍珠　LV4",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV1 x1、木之碎片　LV1 x1、月之碎片　LV1 x1、金之碎片　LV1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "252605ed2bdd8a83",
+  "name": "影之珍珠　LV5",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "c448e24a68f9e9ca",
+  "name": "影之珍珠　LV5",
+  "job": "造盾",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "3d54f83874e0690f",
+  "name": "影之珍珠　LV5",
+  "job": "造斧",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "afd3d6fa0114d78d",
+  "name": "影之珍珠　LV5",
+  "job": "造弓",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "70b828aa6d0ac909",
+  "name": "影之珍珠　LV5",
+  "job": "造铠",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "cc3456f54e1f7d8b",
+  "name": "影之珍珠　LV5",
+  "job": "造枪",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "23ca6a87305a05d4",
+  "name": "影之珍珠　LV5",
+  "job": "造头盔",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "844ba1d5c2c4264f",
+  "name": "影之珍珠　LV5",
+  "job": "造投掷武器",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "d9a0c5350f83eb6c",
+  "name": "影之珍珠　LV5",
+  "job": "造小刀",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "53acfa7fc511e034",
+  "name": "影之珍珠　LV5",
+  "job": "造杖",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "e628156dce9f25bc",
+  "name": "影之珍珠　LV5",
+  "job": "制帽子",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "61c1652a8f406004",
+  "name": "影之珍珠　LV5",
+  "job": "制鞋",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV1 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "dc9feee27f7a0bba",
+  "name": "影之珍珠　LV5",
+  "job": "制药",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "1c7ad6e20d2fae0a",
+  "name": "影之珍珠　LV5",
+  "job": "制衣服",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "8041a3526a55a1b6",
+  "name": "影之珍珠　LV5",
+  "job": "制长袍",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "c95302941f767c7e",
+  "name": "影之珍珠　LV5",
+  "job": "制长靴",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "bf7278efc78c58b7",
+  "name": "影之珍珠　LV5",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV2 x1、木之碎片　LV2 x1、月之碎片　LV2 x1、金之碎片　LV2 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "537daa31533d25db",
+  "name": "影之珍珠　LV6",
+  "job": "料理",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "4d161372d9a87e73",
+  "name": "影之珍珠　LV6",
+  "job": "造盾",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "7b71f979f9fe96eb",
+  "name": "影之珍珠　LV6",
+  "job": "造斧",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "de6a3a9a210000da",
+  "name": "影之珍珠　LV6",
+  "job": "造弓",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "f08a6bfaead471fb",
+  "name": "影之珍珠　LV6",
+  "job": "造铠",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "3a3af097e89f7b8a",
+  "name": "影之珍珠　LV6",
+  "job": "造枪",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "e8a26b32db8a2d87",
+  "name": "影之珍珠　LV6",
+  "job": "造头盔",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "b358a72d3513a593",
+  "name": "影之珍珠　LV6",
+  "job": "造投掷武器",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "19eac73a90c5a6f2",
+  "name": "影之珍珠　LV6",
+  "job": "造小刀",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "70ea753931f2e104",
+  "name": "影之珍珠　LV6",
+  "job": "造杖",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "82b07de370281076",
+  "name": "影之珍珠　LV6",
+  "job": "制帽子",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "a94319b2bb2559d3",
+  "name": "影之珍珠　LV6",
+  "job": "制鞋",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "7ed42c131384841f",
+  "name": "影之珍珠　LV6",
+  "job": "制药",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "d2b098c11be78067",
+  "name": "影之珍珠　LV6",
+  "job": "制衣服",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "5306aa300265db20",
+  "name": "影之珍珠　LV6",
+  "job": "制长袍",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "2a8873c1eecf7879",
+  "name": "影之珍珠　LV6",
+  "job": "制长靴",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "7a19ef8cf8efa81c",
+  "name": "影之珍珠　LV6",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 0 MP",
+  "materials": "阳之碎片　LV3 x1、木之碎片　LV3 x1、月之碎片　LV3 x1、金之碎片　LV3 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "2195e2822f971b35",
+  "name": "硬帽",
+  "job": "制帽子",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x4、印度轻木 x20、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21440.png"
+ },
+ {
+  "id": "c612c69ca76bc095",
+  "name": "硬皮头盔",
+  "job": "造头盔",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x2、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21411.png"
+ },
+ {
+  "id": "bc050779fd688e80",
+  "name": "勇气之斧",
+  "job": "造斧",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20、材料9ee4 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/20203.png"
+ },
+ {
+  "id": "c2a33224806ba5f4",
+  "name": "羽毛袍",
+  "job": "制长袍",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x4、鹿皮 x20、印度轻木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21700.png"
+ },
+ {
+  "id": "bef9d60dbb04f4db",
+  "name": "运动鞋",
+  "job": "制鞋",
+  "lv": 1,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x4、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21819.png"
+ },
+ {
+  "id": "46ad706a93dbbe90",
+  "name": "长剑",
+  "job": "铸剑",
+  "lv": 1,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20043.png"
+ },
+ {
+  "id": "c32f899049e7f2ca",
+  "name": "安全鞋",
+  "job": "制鞋",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x4、鹿皮 x20、材料9ee4 x4、材料d3e9 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21858.png"
+ },
+ {
+  "id": "9bdd23fb294ef0e6",
+  "name": "板盾",
+  "job": "造盾",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x8、印度轻木 x20、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25033.png"
+ },
+ {
+  "id": "8ad79e12d654effd",
+  "name": "彩光回力镖",
+  "job": "造投掷武器",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x9、印度轻木 x20、材料9ee4 x6、枞 x20、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21210.png"
+ },
+ {
+  "id": "b67a7786ed88436e",
+  "name": "刺枪",
+  "job": "造枪",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x7、印度轻木 x20、材料9ee4 x4、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20480.png"
+ },
+ {
+  "id": "fc5a5a651e17d443",
+  "name": "大地之杖",
+  "job": "造杖",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、材料9ee4 x10、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20613.png"
+ },
+ {
+  "id": "e7dbd33b185b6496",
+  "name": "蛋包饭",
+  "job": "料理",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "鸡蛋 x10、牛奶 x15、盐 x5、蕃茄酱 x1、芹菜 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26607.png"
+ },
+ {
+  "id": "45bf8dc3286cf42b",
+  "name": "短战弓",
+  "job": "造弓",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x5、印度轻木 x20、材料9ee4 x2、材料d3e9 x4、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20820.png"
+ },
+ {
+  "id": "8b020aa132010553",
+  "name": "法国面包",
+  "job": "料理",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "小麦粉 x20、牛奶 x20、盐 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26604.png"
+ },
+ {
+  "id": "707bb88ad4f69542",
+  "name": "饭团２",
+  "job": "料理",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x10、盐 x10、材料5062 x5、海苔 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/27304.png"
+ },
+ {
+  "id": "6bc78efb4a132bd9",
+  "name": "粉红铃铛",
+  "job": "宠物饰品",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x10、材料d3e9 x10、苹果薄荷 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98197.png"
+ },
+ {
+  "id": "25f2e340b56c2423",
+  "name": "风袍",
+  "job": "制长袍",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x4、鹿皮 x20、材料d3e9 x10、材料7e6a x2、枞 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21703.png"
+ },
+ {
+  "id": "25a8c8e7b42aae84",
+  "name": "虎斑领巾",
+  "job": "宠物服装",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x10、材料d3e9 x2、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98222.png"
+ },
+ {
+  "id": "4c2ac5fc805e1382",
+  "name": "火舌剑",
+  "job": "铸剑",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x7、材料9ee4 x5、枞 x20、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20041.png"
+ },
+ {
+  "id": "f689314a5cf094e8",
+  "name": "火焰弹",
+  "job": "炸弹转化",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "材料d3e9 x8、材料bd0d x2、枞 x20、材料e729 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/99513.png"
+ },
+ {
+  "id": "9d680b660e3a7135",
+  "name": "激流权杖",
+  "job": "造杖",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、材料9ee4 x12、枞 x20、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20648.png"
+ },
+ {
+  "id": "cf04794526c7713a",
+  "name": "金属枪",
+  "job": "造枪",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x8、印度轻木 x20、材料9ee4 x5、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20435.png"
+ },
+ {
+  "id": "2f23828b8237f9d3",
+  "name": "宽手斧",
+  "job": "造斧",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x7、印度轻木 x20、材料9ee4 x4、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20200.png"
+ },
+ {
+  "id": "c50fcb6df59b4b3a",
+  "name": "猎弓",
+  "job": "造弓",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x3、材料9ee4 x4、材料d3e9 x6、枞 x20、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20819.png"
+ },
+ {
+  "id": "ec94378c2f633111",
+  "name": "皮帽",
+  "job": "制帽子",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x6、鹿皮 x20、材料d3e9 x3、枞 x20、柠檬草 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21457.png"
+ },
+ {
+  "id": "1cc027d432084d7d",
+  "name": "皮鞋",
+  "job": "制鞋",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x4、鹿皮 x20、材料d3e9 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21845.png"
+ },
+ {
+  "id": "15033c4d5bb3325d",
+  "name": "皮装",
+  "job": "制衣服",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x2、材料1c8a x5、鹿皮 x20、材料d3e9 x5、材料7e6a x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21693.png"
+ },
+ {
+  "id": "4bd48b553e2a25a1",
+  "name": "青铜护肩",
+  "job": "宠物装甲",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料1c8a x10、印度轻木 x10、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98172.png"
+ },
+ {
+  "id": "98628cd8d1b56d86",
+  "name": "青铜颈圈",
+  "job": "宠物项圈",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料9ee4 x5、材料d3e9 x20、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98157.png"
+ },
+ {
+  "id": "02ebd6d552929fc5",
+  "name": "青铜铠甲",
+  "job": "造铠",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x7、印度轻木 x20、材料9ee4 x2、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21637.png"
+ },
+ {
+  "id": "8ae5f70a67ead6bb",
+  "name": "轻帽",
+  "job": "制帽子",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x5、印度轻木 x20、材料d3e9 x2、柠檬草 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21442.png"
+ },
+ {
+  "id": "950d61c976173fba",
+  "name": "轻型铠甲",
+  "job": "造铠",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x4、鹿皮 x20、材料9ee4 x5、材料bd0d x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21609.png"
+ },
+ {
+  "id": "3e17be9138b8fa8c",
+  "name": "生命力回复药（150）",
+  "job": "制药",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "苹果薄荷 x10、柠檬草 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26218.png"
+ },
+ {
+  "id": "4dc974e7fa12e6af",
+  "name": "石弹",
+  "job": "炸弹转化",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "材料deae x6、材料f4aa x2、黄月木 x20、材料d3e9 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/99512.png"
+ },
+ {
+  "id": "09e7537f12840dbb",
+  "name": "铁板布盔",
+  "job": "造头盔",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x4、材料1c8a x3、材料9ee4 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21402.png"
+ },
+ {
+  "id": "4134a4971ce95bb8",
+  "name": "铜铁皮盔",
+  "job": "造头盔",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x5、材料1c8a x2、材料9ee4 x3、材料d3e9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21412.png"
+ },
+ {
+  "id": "e6a402672c0509a2",
+  "name": "突刺剑",
+  "job": "铸剑",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、印度轻木 x20、材料9ee4 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/20004.png"
+ },
+ {
+  "id": "256a5374f475daf6",
+  "name": "网袍",
+  "job": "制长袍",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x2、鹿皮 x20、材料d3e9 x10、枞 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21705.png"
+ },
+ {
+  "id": "5e55be699694119c",
+  "name": "细刃掷刀",
+  "job": "造小刀",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x7、材料d3e9 x4、枞 x20、材料bd0d x3、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21064.png"
+ },
+ {
+  "id": "81a35602ddf5faf3",
+  "name": "想泉丸",
+  "job": "制药",
+  "lv": 2,
+  "npc": "耗 20 MP",
+  "materials": "桃连蛇 x20、桃茂 x20、桃冠 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/27059.png"
+ },
+ {
+  "id": "8f6d2239ef53b5c8",
+  "name": "薰香包",
+  "job": "饰品铸造",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "苹果薄荷 x10、柠檬草 x10、材料1c8a x1、材料d3e9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/99031.png"
+ },
+ {
+  "id": "32929938bf21536e",
+  "name": "影之珍珠　LV2",
+  "job": "料理",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "daf81d341c4f06e8",
+  "name": "影之珍珠　LV2",
+  "job": "造盾",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "76723a4f93f0aeec",
+  "name": "影之珍珠　LV2",
+  "job": "造斧",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "60f95be5cb7f4e4d",
+  "name": "影之珍珠　LV2",
+  "job": "造弓",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "3349c1737f46d065",
+  "name": "影之珍珠　LV2",
+  "job": "造铠",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "b77bd30686821771",
+  "name": "影之珍珠　LV2",
+  "job": "造枪",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "0d4acfc4e2a0399b",
+  "name": "影之珍珠　LV2",
+  "job": "造头盔",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "2277732fc2ee226f",
+  "name": "影之珍珠　LV2",
+  "job": "造投掷武器",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "6b21c3bd7d01c3ef",
+  "name": "影之珍珠　LV2",
+  "job": "造小刀",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "dd23d83eff9f5cef",
+  "name": "影之珍珠　LV2",
+  "job": "造杖",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "247b2dbf60c22e9f",
+  "name": "影之珍珠　LV2",
+  "job": "制帽子",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "00e0ee08493dd469",
+  "name": "影之珍珠　LV2",
+  "job": "制鞋",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "368f2c92064dbb8c",
+  "name": "影之珍珠　LV2",
+  "job": "制药",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "8a1206a13c0bead5",
+  "name": "影之珍珠　LV2",
+  "job": "制衣服",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "ff2753ac1d91c2c4",
+  "name": "影之珍珠　LV2",
+  "job": "制长袍",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "b0c9772cfac53da2",
+  "name": "影之珍珠　LV2",
+  "job": "制长靴",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "865741e664cd8388",
+  "name": "影之珍珠　LV2",
+  "job": "铸剑",
+  "lv": 2,
+  "npc": "耗 0 MP",
+  "materials": "材料f821 x1、材料7fc3 x1、材料25d4 x1、材料8f30 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "bfd64caabe37a9cc",
+  "name": "硬皮靴",
+  "job": "制长靴",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x5、鹿皮 x20、材料d3e9 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21844.png"
+ },
+ {
+  "id": "f5f76b74e927134d",
+  "name": "幼芽晶石",
+  "job": "宠物晶石",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x20、苹果薄荷 x15、柠檬草 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98237.png"
+ },
+ {
+  "id": "a14004eaea34d4bd",
+  "name": "羽毛装",
+  "job": "制衣服",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x11、鹿皮 x20、材料d3e9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21650.png"
+ },
+ {
+  "id": "d28f4f3d50ef92f5",
+  "name": "鸢盾",
+  "job": "造盾",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x7、印度轻木 x20、材料9ee4 x3、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25068.png"
+ },
+ {
+  "id": "80a3e0e27ea6d852",
+  "name": "圆盘小刀",
+  "job": "造小刀",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x6、材料9ee4 x3、材料d3e9 x3、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21079.png"
+ },
+ {
+  "id": "0d61272560621bd1",
+  "name": "陨石之鼓",
+  "job": "饰品铸造",
+  "lv": 2,
+  "npc": "耗 10 MP",
+  "materials": "鹿皮 x20、枞 x10、材料deae x1、材料3fc1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26004.png"
+ },
+ {
+  "id": "8c3a2efc6d7b9c00",
+  "name": "战斗手斧",
+  "job": "造斧",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、印度轻木 x20、枞 x20、材料bd0d x5",
+  "img": "https://www.93moli.com.co/assets/img/item/20217.png"
+ },
+ {
+  "id": "53a69ea3fd721c48",
+  "name": "长靴",
+  "job": "制长靴",
+  "lv": 2,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x3、材料1c8a x3、鹿皮 x20、材料d3e9 x3、材料7e6a x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21871.png"
+ },
+ {
+  "id": "69509acd81d23355",
+  "name": "追迹者",
+  "job": "造投掷武器",
+  "lv": 2,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x7、印度轻木 x20、材料9ee4 x4、枞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21202.png"
+ },
+ {
+  "id": "1dec4fc86c3b4fac",
+  "name": "暗杀回力镖",
+  "job": "造投掷武器",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x8、材料d3e9 x6、枞 x20、材料bd0d x5、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21204.png"
+ },
+ {
+  "id": "4345fdc8c3ba06bd",
+  "name": "白银护肩",
+  "job": "宠物装甲",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料d3e9 x10、材料7e6a x5、黄月木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98173.png"
+ },
+ {
+  "id": "d07bf1e400c39967",
+  "name": "编织的靴子",
+  "job": "制长靴",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x5、鹿皮 x20、枞 x20、材料7e6a x9、材料05ee x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21897.png"
+ },
+ {
+  "id": "16026d6e90db81e1",
+  "name": "炒面",
+  "job": "料理",
+  "lv": 3,
+  "npc": "耗 10 MP",
+  "materials": "小麦粉 x20、盐 x10、海苔 x20、生姜 x12",
+  "img": "https://www.93moli.com.co/assets/img/item/26636.png"
+ },
+ {
+  "id": "93dfbb9adf5f617a",
+  "name": "丛林领巾",
+  "job": "宠物服装",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x3、材料1c8a x10、材料d3e9 x5、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98223.png"
+ },
+ {
+  "id": "f428500b45a1c6b4",
+  "name": "放有猛毒的饵",
+  "job": "料理",
+  "lv": 3,
+  "npc": "耗 1 MP",
+  "materials": "牛肉 x20、材料dadc x1",
+  "img": "https://www.93moli.com.co/assets/img/item/27000.png"
+ },
+ {
+  "id": "2d0bf1492225db79",
+  "name": "放有猛毒的饵",
+  "job": "制药",
+  "lv": 3,
+  "npc": "耗 1 MP",
+  "materials": "牛肉 x20、材料dadc x1",
+  "img": "https://www.93moli.com.co/assets/img/item/27000.png"
+ },
+ {
+  "id": "b95cbde8764904db",
+  "name": "钢斧",
+  "job": "造斧",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料9ee4 x9、黄月木 x20、材料ae72 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/20217.png"
+ },
+ {
+  "id": "ca13c408d2491c2b",
+  "name": "哥特盾",
+  "job": "造盾",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x3、材料9ee4 x4、材料bd0d x4、黄月木 x20、材料ae72 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/25078.png"
+ },
+ {
+  "id": "820f54add7a1e974",
+  "name": "格斗弓",
+  "job": "造弓",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、材料bd0d x9、材料7e6a x9、黄月木 x20、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20829.png"
+ },
+ {
+  "id": "c949cade59ea5cfc",
+  "name": "格斗手斧",
+  "job": "造斧",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x9、材料9ee4 x5、材料bd0d x5、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20247.png"
+ },
+ {
+  "id": "bae96ee1e56a0861",
+  "name": "光之鞋",
+  "job": "制鞋",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x5、鹿皮 x20、材料d3e9 x4、材料7e6a x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21840.png"
+ },
+ {
+  "id": "f63cf95e047a097b",
+  "name": "厚底靴",
+  "job": "制长靴",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "印度轻木 x20、材料1c8a x8、鹿皮 x20、材料d3e9 x4、材料7e6a x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21869.png"
+ },
+ {
+  "id": "d0661b6a7dc4a720",
+  "name": "滑翔小刀",
+  "job": "造小刀",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x8、枞 x20、材料bd0d x5、材料7e6a x4、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21097.png"
+ },
+ {
+  "id": "240040cdf4f87ff3",
+  "name": "环甲",
+  "job": "造铠",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料9ee4 x4、枞 x20、材料bd0d x5、材料ae72 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21633.png"
+ },
+ {
+  "id": "35f12821719262be",
+  "name": "环袍",
+  "job": "制长袍",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x5、材料9ee4 x8、材料7e6a x7、材料05ee x3、黄月木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21706.png"
+ },
+ {
+  "id": "ee6e2addf2354fe2",
+  "name": "金属护额",
+  "job": "造头盔",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x4、材料9ee4 x5、材料d3e9 x2、材料bd0d x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21417.png"
+ },
+ {
+  "id": "57f5dcbbdb663420",
+  "name": "可爱的帽子",
+  "job": "制帽子",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x6、材料d3e9 x6、材料7e6a x5、果梨 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21442.png"
+ },
+ {
+  "id": "067bed34f1813cb0",
+  "name": "冷冻弹",
+  "job": "炸弹转化",
+  "lv": 3,
+  "npc": "耗 10 MP",
+  "materials": "材料bd0d x8、材料ae72 x4、材料6ca7 x12、铁杉 x16、材料7e6a x8",
+  "img": "https://www.93moli.com.co/assets/img/item/99515.png"
+ },
+ {
+  "id": "84d6d0df004b1f27",
+  "name": "面包剑",
+  "job": "铸剑",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x7、材料9ee4 x6、材料bd0d x5",
+  "img": "https://www.93moli.com.co/assets/img/item/20054.png"
+ },
+ {
+  "id": "bdda84948acfcf1c",
+  "name": "魔之权杖",
+  "job": "造杖",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、材料9ee4 x11、材料bd0d x8、黄月木 x20、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20628.png"
+ },
+ {
+  "id": "6b165442e912a58d",
+  "name": "魔之手杖",
+  "job": "造杖",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、材料9ee4 x14、枞 x20、材料bd0d x2、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20606.png"
+ },
+ {
+  "id": "47b0720fb24d45ef",
+  "name": "强弓",
+  "job": "造弓",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、枞 x20、材料bd0d x8、材料7e6a x7、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20821.png"
+ },
+ {
+  "id": "7ee9ec6a6349f1c6",
+  "name": "青椒肉丝",
+  "job": "料理",
+  "lv": 3,
+  "npc": "耗 10 MP",
+  "materials": "青椒 x20、盐 x10、竹笋 x20、牛肉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26650.png"
+ },
+ {
+  "id": "97c655352aa2b46a",
+  "name": "轻型锁炼甲",
+  "job": "造铠",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x6、材料9ee4 x10、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21627.png"
+ },
+ {
+  "id": "ab70d2fd3da66700",
+  "name": "杀敌回力镖",
+  "job": "造投掷武器",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x10、枞 x20、材料bd0d x12、黄月木 x20、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21204.png"
+ },
+ {
+  "id": "83c0415b0ae2e43e",
+  "name": "生命力回复药（200）",
+  "job": "制药",
+  "lv": 3,
+  "npc": "耗 10 MP",
+  "materials": "苹果薄荷 x10、柠檬草 x10、蝴蝶花 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/26218.png"
+ },
+ {
+  "id": "50c7bca7d27ddd74",
+  "name": "手榴弹",
+  "job": "炸弹转化",
+  "lv": 3,
+  "npc": "耗 10 MP",
+  "materials": "材料9ee4 x8、材料bd0d x6、枞 x20、黄月木 x20、材料7e6a x4",
+  "img": "https://www.93moli.com.co/assets/img/item/99514.png"
+ },
+ {
+  "id": "90d41b20121836a6",
+  "name": "双手剑",
+  "job": "铸剑",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、枞 x20、材料bd0d x8、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20094.png"
+ },
+ {
+  "id": "aef585b9a1d20b7c",
+  "name": "锁炼装",
+  "job": "制衣服",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料9ee4 x15、材料bd0d x5、材料05ee x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21694.png"
+ },
+ {
+  "id": "24d8198def2f967e",
+  "name": "铁制头盔",
+  "job": "造头盔",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x3、材料9ee4 x10、材料bd0d x3、材料7e6a x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21403.png"
+ },
+ {
+  "id": "f9a34f6f7a85fc8f",
+  "name": "铜颈圈",
+  "job": "宠物项圈",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料bd0d x20、材料d3e9 x20、枞 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98158.png"
+ },
+ {
+  "id": "53aeefda95eb9afc",
+  "name": "土灵晶石",
+  "job": "宠物晶石",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x20、材料bd0d x5、苹果薄荷 x15、柠檬草 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/98238.png"
+ },
+ {
+  "id": "a5e87c554519afa5",
+  "name": "细直刃小刀",
+  "job": "造小刀",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x7、材料7e6a x7、黄月木 x20、材料ae72 x5、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21013.png"
+ },
+ {
+  "id": "1eb385ef22d7a0f4",
+  "name": "漩涡重盾",
+  "job": "造盾",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "印度轻木 x20、材料9ee4 x7、枞 x20、材料bd0d x3、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25073.png"
+ },
+ {
+  "id": "fa520117cdab728f",
+  "name": "雪之结晶",
+  "job": "饰品铸造",
+  "lv": 3,
+  "npc": "耗 10 MP",
+  "materials": "永久冰石 x10、盐 x20、材料9ee4 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25831.png"
+ },
+ {
+  "id": "0456bf89c06e3ee1",
+  "name": "血淋淋铃铛",
+  "job": "宠物饰品",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料7e6a x10、黄月木 x15、柠檬草 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/98198.png"
+ },
+ {
+  "id": "f9486e8329373078",
+  "name": "银折扇",
+  "job": "饰品铸造",
+  "lv": 3,
+  "npc": "耗 10 MP",
+  "materials": "蝴蝶花 x10、材料bd0d x5、茱萸木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26535.png"
+ },
+ {
+  "id": "d382f1e42449801d",
+  "name": "影之珍珠　LV3",
+  "job": "料理",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "08a0d542435e3b6a",
+  "name": "影之珍珠　LV3",
+  "job": "造盾",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "5fbc90d216c71f0d",
+  "name": "影之珍珠　LV3",
+  "job": "造斧",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "bcc8faa326e02b01",
+  "name": "影之珍珠　LV3",
+  "job": "造弓",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "312d01cf53cce11d",
+  "name": "影之珍珠　LV3",
+  "job": "造铠",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "f9ab28ac31da7f4a",
+  "name": "影之珍珠　LV3",
+  "job": "造枪",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "f64661ca910a8302",
+  "name": "影之珍珠　LV3",
+  "job": "造头盔",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "343ceb8073cbeb5e",
+  "name": "影之珍珠　LV3",
+  "job": "造投掷武器",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "3494d75ff6ca6966",
+  "name": "影之珍珠　LV3",
+  "job": "造小刀",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "734ab2dd04524b40",
+  "name": "影之珍珠　LV3",
+  "job": "造杖",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "b3fd4abe06125204",
+  "name": "影之珍珠　LV3",
+  "job": "制帽子",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "a3c1c5a8d9c68907",
+  "name": "影之珍珠　LV3",
+  "job": "制鞋",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "fe5d4919fc7af8f7",
+  "name": "影之珍珠　LV3",
+  "job": "制药",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "5fc2b2f064a65e60",
+  "name": "影之珍珠　LV3",
+  "job": "制衣服",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "5d5907f381e0ca6f",
+  "name": "影之珍珠　LV3",
+  "job": "制长袍",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "13c2d3e03e3be4ac",
+  "name": "影之珍珠　LV3",
+  "job": "制长靴",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "4b1f03a04da16ae6",
+  "name": "影之珍珠　LV3",
+  "job": "铸剑",
+  "lv": 3,
+  "npc": "耗 0 MP",
+  "materials": "材料5456 x1、材料b1a1 x1、材料ac89 x1、材料4ef1 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26804.png"
+ },
+ {
+  "id": "99d4d179c1a84641",
+  "name": "硬皮服",
+  "job": "制衣服",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x5、鹿皮 x20、材料d3e9 x5、材料bd0d x3、材料7e6a x6",
+  "img": "https://www.93moli.com.co/assets/img/item/21684.png"
+ },
+ {
+  "id": "8366a607ccfdc016",
+  "name": "硬皮帽",
+  "job": "制帽子",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x4、鹿皮 x20、材料d3e9 x5、材料7e6a x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21449.png"
+ },
+ {
+  "id": "8054127ec8bb01fc",
+  "name": "硬皮袍",
+  "job": "制长袍",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x7、鹿皮 x20、材料d3e9 x8、材料7e6a x5、黄月木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21701.png"
+ },
+ {
+  "id": "fb81f2c1ba3ff743",
+  "name": "战鞋",
+  "job": "制鞋",
+  "lv": 3,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x4、材料1c8a x2、鹿皮 x20、材料9ee4 x5、材料7e6a x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21824.png"
+ },
+ {
+  "id": "645e80e7ffd2f543",
+  "name": "长柄尖枪",
+  "job": "造枪",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x8、枞 x20、材料bd0d x6、黄月木 x20、材料ae72 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/20422.png"
+ },
+ {
+  "id": "0eb360ffe7b4d7df",
+  "name": "长柄弯枪",
+  "job": "造枪",
+  "lv": 3,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料9ee4 x6、枞 x20、材料bd0d x3、黄月木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20422.png"
+ },
+ {
+  "id": "612c9968c6ea771b",
+  "name": "霸葛头盔",
+  "job": "造头盔",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x4、材料9ee4 x4、材料bd0d x5、材料ae72 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21407.png"
+ },
+ {
+  "id": "a0537ce95e221636",
+  "name": "薄板鞋",
+  "job": "制鞋",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x10、鹿皮 x20、材料9ee4 x3、材料bd0d x3、材料05ee x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21857.png"
+ },
+ {
+  "id": "3e31291e08528875",
+  "name": "毕克银酸",
+  "job": "制药",
+  "lv": 4,
+  "npc": "耗 20 MP",
+  "materials": "材料9acc x1、纯银 x1、摩斯蜥蜴 x1、井底蛙 x1、恶魔鱼 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/27239.png"
+ },
+ {
+  "id": "a53f50a7c1c4fd3f",
+  "name": "布甲",
+  "job": "制衣服",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料bd0d x5、材料7e6a x7、材料05ee x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21693.png"
+ },
+ {
+  "id": "505d8cb4ddd0360c",
+  "name": "超强狙击弓",
+  "job": "造弓",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、材料ae72 x11、材料05ee x11、铁杉 x20、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20828.png"
+ },
+ {
+  "id": "bbc4ce28b43a2b54",
+  "name": "榇甲",
+  "job": "制衣服",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料7e6a x10、材料05ee x10、材料0d81 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21692.png"
+ },
+ {
+  "id": "979734e20cd3043c",
+  "name": "恶魔风笛",
+  "job": "饰品铸造",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料142b x1、孟宗竹 x20、材料deae x1、材料9ee4 x2、材料d3e9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26002.png"
+ },
+ {
+  "id": "5f2089c8e9d71636",
+  "name": "儿童餐",
+  "job": "料理",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "白饭 x10、盐 x10、材料5062 x5、海苔 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/27301.png"
+ },
+ {
+  "id": "5afda0f7a470c0c1",
+  "name": "耳柄小刀",
+  "job": "造小刀",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x8、黄月木 x20、材料ae72 x7、材料05ee x7、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21057.png"
+ },
+ {
+  "id": "2895669b78df0ec3",
+  "name": "翡翠铃铛",
+  "job": "宠物饰品",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x5、材料05ee x10、材料acbe x10、黄月木 x10、蝴蝶花 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98199.png"
+ },
+ {
+  "id": "5c2471bb2c56853d",
+  "name": "蜂巢",
+  "job": "炸弹转化",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x8、材料0d81 x8、蝴蝶花 x20、桃木 x20、材料05ee x8",
+  "img": "https://www.93moli.com.co/assets/img/item/99517.png"
+ },
+ {
+  "id": "5ba5b9f6df0a2d87",
+  "name": "钢铁铠甲",
+  "job": "造铠",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x13、材料bd0d x4、黄月木 x20、材料ae72 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21607.png"
+ },
+ {
+  "id": "6e96f29e95773076",
+  "name": "狐皮披风",
+  "job": "制长袍",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "狐皮 x4、材料05ee x20、材料43ca x4、枞 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21725.png"
+ },
+ {
+  "id": "5ffc1add35ff8e3c",
+  "name": "皇后手镯",
+  "job": "造盾",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "1339218d0e289ed4",
+  "name": "皇后手镯",
+  "job": "造斧",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "58cfaa45327afb1b",
+  "name": "皇后手镯",
+  "job": "造弓",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "a90b480b69055253",
+  "name": "皇后手镯",
+  "job": "造铠",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "d4a837952104a6fb",
+  "name": "皇后手镯",
+  "job": "造枪",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "28341d6d37274514",
+  "name": "皇后手镯",
+  "job": "造头盔",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "f253b8f116b1a34d",
+  "name": "皇后手镯",
+  "job": "造投掷武器",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "016615845f41b840",
+  "name": "皇后手镯",
+  "job": "造小刀",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "ba55e59910fc9cab",
+  "name": "皇后手镯",
+  "job": "造杖",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "dfd0d31c5bd1e24e",
+  "name": "皇后手镯",
+  "job": "制帽子",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "09b16024104f54f3",
+  "name": "皇后手镯",
+  "job": "制鞋",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "68cef705893c7da7",
+  "name": "皇后手镯",
+  "job": "制衣服",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "27d4946b80fe6310",
+  "name": "皇后手镯",
+  "job": "制长袍",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "701eea90519a2296",
+  "name": "皇后手镯",
+  "job": "制长靴",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "e7741ca4eb1c6df6",
+  "name": "皇后手镯",
+  "job": "铸剑",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x5、钛矿石 x20、材料bd0d x1、材料0d81 x1、冰冻爱丽丝 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25838.png"
+ },
+ {
+  "id": "1ac78693e2136e89",
+  "name": "健康颈圈",
+  "job": "宠物项圈",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料bd0d x20、材料7e6a x20、材料05ee x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98159.png"
+ },
+ {
+  "id": "78f9007495bd8512",
+  "name": "角饰头盔",
+  "job": "造头盔",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x5、材料9ee4 x5、材料bd0d x5、材料ae72 x5、材料05ee x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21479.png"
+ },
+ {
+  "id": "77e96c929ed3beb2",
+  "name": "金属皮甲",
+  "job": "造铠",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x6、材料bd0d x9、黄月木 x20、材料ae72 x8、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21625.png"
+ },
+ {
+  "id": "484729b10add8f1b",
+  "name": "狙击之弓",
+  "job": "造弓",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、材料7e6a x10、黄月木 x20、材料ae72 x10、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20829.png"
+ },
+ {
+  "id": "0700ae5deba27179",
+  "name": "恋爱耳环",
+  "job": "饰品铸造",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "恋爱苹果 x2、苹果薄荷 x10、材料ae72 x1、材料0d81 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/25461.png"
+ },
+ {
+  "id": "f0e8abf4529e81db",
+  "name": "绿星晶石",
+  "job": "宠物晶石",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x10、材料ae72 x25、果梨 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98239.png"
+ },
+ {
+  "id": "d8dfff42ca7d2d03",
+  "name": "轮刃",
+  "job": "炸弹转化",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料bd0d x8、材料ae72 x8、材料e1b6 x16、铁杉 x20、材料05ee x4",
+  "img": "https://www.93moli.com.co/assets/img/item/99516.png"
+ },
+ {
+  "id": "436bd1a54cd5631d",
+  "name": "猫眼耳环",
+  "job": "饰品铸造",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "材料c923 x1、材料0d81 x1、材料bd0d x3、材料ae72 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25495.png"
+ },
+ {
+  "id": "5c341dd9772b1fe4",
+  "name": "迷魂药",
+  "job": "制药",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "恶魔鱼 x1、井底蛙 x1、摩斯蜥蜴 x1、恋爱苹果 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26221.png"
+ },
+ {
+  "id": "12ca6f04658dbd18",
+  "name": "骑士小刀",
+  "job": "造小刀",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x8、材料05ee x8、铁杉 x20、材料0d81 x7、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21060.png"
+ },
+ {
+  "id": "951758ba8dbaf7fa",
+  "name": "亲子井",
+  "job": "料理",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "鸡蛋 x20、葱 x20、酱油 x20、鸡肉 x20、米 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26639.png"
+ },
+ {
+  "id": "58f147fe3fd52b68",
+  "name": "锐角回力镖",
+  "job": "造投掷武器",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料7e6a x15、黄月木 x20、材料ae72 x11、铁杉 x20、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21206.png"
+ },
+ {
+  "id": "1ed25b59ccda6155",
+  "name": "烧鸡",
+  "job": "料理",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "柠檬草 x20、盐 x20、鸡肉 x20、胡椒 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26622.png"
+ },
+ {
+  "id": "e6cd62f8f47f9b80",
+  "name": "生命力回复药（250）",
+  "job": "制药",
+  "lv": 4,
+  "npc": "耗 10 MP",
+  "materials": "柠檬草 x10、蝴蝶花 x15、果梨 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/26225.png"
+ },
+ {
+  "id": "bb2db6179dd3643a",
+  "name": "狮子回力镖",
+  "job": "造投掷武器",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、材料7e6a x10、黄月木 x20、材料05ee x11、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21206.png"
+ },
+ {
+  "id": "874bd88bfd9c47e8",
+  "name": "时髦帽子",
+  "job": "制帽子",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x6、柠檬草 x20、材料7e6a x6、蝴蝶花 x20、材料05ee x6",
+  "img": "https://www.93moli.com.co/assets/img/item/21433.png"
+ },
+ {
+  "id": "437b6172541d9f8d",
+  "name": "士兵盾",
+  "job": "造盾",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x4、材料9ee4 x4、材料bd0d x4、材料ae72 x4、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25003.png"
+ },
+ {
+  "id": "aefa325f6aeface5",
+  "name": "双叉戟",
+  "job": "造枪",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x10、黄月木 x20、材料ae72 x10、铁杉 x20、材料0d81 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/20408.png"
+ },
+ {
+  "id": "19c16e8d82af10d6",
+  "name": "双刃斧",
+  "job": "造斧",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、材料9ee4 x10、材料bd0d x7、材料ae72 x5、材料0d81 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/20252.png"
+ },
+ {
+  "id": "db4e096ad055a066",
+  "name": "双刃长剑",
+  "job": "铸剑",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x15、材料9ee4 x5、黄月木 x20、材料ae72 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/20049.png"
+ },
+ {
+  "id": "61b353ce515d6b52",
+  "name": "水手领巾",
+  "job": "宠物服装",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x5、材料1c8a x10、材料7e6a x5、材料05ee x5、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98224.png"
+ },
+ {
+  "id": "d167e9e9985b390b",
+  "name": "穗枪",
+  "job": "造枪",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x8、材料bd0d x7、黄月木 x20、材料ae72 x7、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20400.png"
+ },
+ {
+  "id": "a9e8014eeab40e99",
+  "name": "锁炼鞋",
+  "job": "制鞋",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x10、材料9ee4 x6、材料bd0d x2、材料7e6a x2、材料ae72 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21817.png"
+ },
+ {
+  "id": "d9ff82fee313d647",
+  "name": "锁炼靴",
+  "job": "制长靴",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x8、材料bd0d x3、材料7e6a x3、材料ae72 x3、材料acbe x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21866.png"
+ },
+ {
+  "id": "fa038a5f68fc1cd6",
+  "name": "锁炼长靴",
+  "job": "制长靴",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料1c8a x6、材料9ee4 x6、材料bd0d x6、材料05ee x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21830.png"
+ },
+ {
+  "id": "40655c44d55208ff",
+  "name": "锁刃剑",
+  "job": "铸剑",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、黄月木 x20、材料ae72 x7、材料0d81 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/20051.png"
+ },
+ {
+  "id": "708cb5eaed29d1db",
+  "name": "铁血肩甲",
+  "job": "宠物装甲",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料d3e9 x10、材料7e6a x10、黄月木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98174.png"
+ },
+ {
+  "id": "3be1df8e107378c1",
+  "name": "乌鸦之袍",
+  "job": "制长袍",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x10、鹿皮 x20、材料7e6a x10、材料05ee x6、铁杉 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21705.png"
+ },
+ {
+  "id": "401e04a0cf24a0f0",
+  "name": "贤者权杖",
+  "job": "造杖",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、材料bd0d x12、材料ae72 x12、铁杉 x20、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20638.png"
+ },
+ {
+  "id": "38a66d04d86eca06",
+  "name": "贤者手杖",
+  "job": "造杖",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、枞 x20、材料bd0d x10、材料ae72 x10、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20616.png"
+ },
+ {
+  "id": "9fd73041beaa5645",
+  "name": "鸭舌帽",
+  "job": "制帽子",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "鹿皮 x20、材料d3e9 x11、材料7e6a x11、果梨 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21439.png"
+ },
+ {
+  "id": "8ca681c078fa1625",
+  "name": "月亮之袍",
+  "job": "制长袍",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x6、鹿皮 x20、材料7e6a x10、材料acbe x11、铁杉 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21707.png"
+ },
+ {
+  "id": "97bc17dd467f9a38",
+  "name": "长战斧",
+  "job": "造斧",
+  "lv": 4,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x8、材料9ee4 x8、材料bd0d x7、材料ae72 x3、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20206.png"
+ },
+ {
+  "id": "a407b7d35beb3223",
+  "name": "重盾",
+  "job": "造盾",
+  "lv": 4,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x2、材料9ee4 x2、材料bd0d x3、材料ae72 x5、材料0d81 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/25053.png"
+ },
+ {
+  "id": "b24d8742f56a5aeb",
+  "name": "阿修塔罗回力镖",
+  "job": "造投掷武器",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、铁杉 x20、琵琶木 x20、材料0d81 x20、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21234.png"
+ },
+ {
+  "id": "d57887550d879acb",
+  "name": "北斗之鎌刀",
+  "job": "造投掷武器",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料5cf9 x6、茱萸木 x20、铁杉 x20、琵琶木 x20、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21251.png"
+ },
+ {
+  "id": "acbc727401ac10eb",
+  "name": "冲击弓",
+  "job": "造弓",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x5、铁杉 x20、材料0d81 x19、琵琶木 x20、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20821.png"
+ },
+ {
+  "id": "2aa755ba3197ba9d",
+  "name": "大地晶石",
+  "job": "宠物晶石",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x10、材料ae72 x10、材料0d81 x20、桃木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98240.png"
+ },
+ {
+  "id": "b6c151f8632f3591",
+  "name": "东方法衣",
+  "job": "制长袍",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x10、鹿皮 x20、材料05ee x10、材料0652 x11、铁杉 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21706.png"
+ },
+ {
+  "id": "e34d2d03c400b2e0",
+  "name": "反光之盾",
+  "job": "造盾",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x6、材料bd0d x6、材料0d81 x4、材料2db0 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/25047.png"
+ },
+ {
+  "id": "ec5ac0a2c23cfb81",
+  "name": "防护靴",
+  "job": "制长靴",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料5cf9 x3、材料9ee4 x4、材料0d81 x2、材料acbe x3、材料0652 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21904.png"
+ },
+ {
+  "id": "4c92bc8cfe1fd95b",
+  "name": "高级帽子",
+  "job": "制帽子",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料05ee x8、材料0652 x10、桃木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21434.png"
+ },
+ {
+  "id": "17bcd2a147aa1321",
+  "name": "格斗剑",
+  "job": "铸剑",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、材料bd0d x3、材料ae72 x6、铁杉 x20、材料0d81 x7",
+  "img": "https://www.93moli.com.co/assets/img/item/20015.png"
+ },
+ {
+  "id": "8eabeb22677c7ce6",
+  "name": "葛理克头盔",
+  "job": "造头盔",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料05ee x5、材料ae72 x5、材料0d81 x5、材料acbe x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21415.png"
+ },
+ {
+  "id": "76c147804e127ffa",
+  "name": "功夫装",
+  "job": "制衣服",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "茱萸木 x20、材料5cf9 x4、材料ae72 x3、材料0d81 x7、材料0652 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21737.png"
+ },
+ {
+  "id": "22185a083cc1d29d",
+  "name": "钩爪斧",
+  "job": "造斧",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、材料bd0d x10、材料ae72 x10、材料0d81 x5、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20218.png"
+ },
+ {
+  "id": "7a0b590e4c705c68",
+  "name": "贵妇领巾",
+  "job": "宠物服装",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x5、材料05ee x10、材料acbe x10、材料0652 x5、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98225.png"
+ },
+ {
+  "id": "216ed38c96029466",
+  "name": "汉堡",
+  "job": "料理",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "鸡蛋 x20、葱 x20、蕃茄酱 x3、牛肉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26667.png"
+ },
+ {
+  "id": "c52e260e94574f9a",
+  "name": "黑作太刀",
+  "job": "铸剑",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料9ee4 x10、材料5cf9 x7、材料0d81 x7、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20101.png"
+ },
+ {
+  "id": "5e395c83536cca3d",
+  "name": "琥珀权杖",
+  "job": "造杖",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、铁杉 x20、琵琶木 x20、材料0d81 x17、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20659.png"
+ },
+ {
+  "id": "972baa8e6f8946b0",
+  "name": "琥珀杖",
+  "job": "造杖",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、黄月木 x20、铁杉 x20、琵琶木 x20、材料0d81 x16",
+  "img": "https://www.93moli.com.co/assets/img/item/20607.png"
+ },
+ {
+  "id": "a0d2d3056b81d477",
+  "name": "护卫枪",
+  "job": "造枪",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、材料bd0d x15、铁杉 x20、材料0d81 x10、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20461.png"
+ },
+ {
+  "id": "fa34e77f18a53479",
+  "name": "环服",
+  "job": "制衣服",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料9ee4 x10、材料05ee x6、材料0d81 x5、材料acbe x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21653.png"
+ },
+ {
+  "id": "5fc7ab5714ef63f9",
+  "name": "黄金肩甲",
+  "job": "宠物装甲",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x5、材料bd0d x5、材料05ee x10、材料acbe x20、铁杉 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/98175.png"
+ },
+ {
+  "id": "3ddcc611338a3da4",
+  "name": "黄色炸弹",
+  "job": "炸弹转化",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x10、材料0d81 x10、铁杉 x20、琵琶木 x20、材料acbe x8",
+  "img": "https://www.93moli.com.co/assets/img/item/99518.png"
+ },
+ {
+  "id": "f3b3bd3c8df3c7c1",
+  "name": "剑齿铠甲",
+  "job": "造铠",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x3、材料5cf9 x6、材料0d81 x5、材料2db0 x4、茱萸木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21731.png"
+ },
+ {
+  "id": "83e99b30679419bc",
+  "name": "剑客帽",
+  "job": "制帽子",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料0652 x4、材料7e6a x10、桃木 x20、茱萸木 x20、材料f4aa x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21509.png"
+ },
+ {
+  "id": "071cadc1c7920c2d",
+  "name": "酱油猪骨拉面",
+  "job": "料理",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "猪肉 x20、海苔 x20、酱油 x20、鸡蛋 x20、小麦粉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26649.png"
+ },
+ {
+  "id": "a4aa4f75c69d936e",
+  "name": "开放式头盔",
+  "job": "造头盔",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料05ee x5、材料ae72 x5、材料0d81 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/21482.png"
+ },
+ {
+  "id": "95a3f22215d403b8",
+  "name": "阔刃斧",
+  "job": "造斧",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、材料bd0d x10、材料ae72 x10、琵琶木 x20、材料2db0 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20245.png"
+ },
+ {
+  "id": "65fb065c4d50872d",
+  "name": "蓝徽章之帽",
+  "job": "制帽子",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料05ee x7、果梨 x20、材料acbe x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21466.png"
+ },
+ {
+  "id": "01200ddcb13fcd04",
+  "name": "泪石之戒",
+  "job": "饰品铸造",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "材料0640 x1、材料0d81 x1、材料ae72 x2、琵琶木 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25881.png"
+ },
+ {
+  "id": "fc724a2aa2d12450",
+  "name": "龙之环",
+  "job": "饰品铸造",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "湿地毒蛇 x5、材料0d81 x3、材料ae72 x1、材料deae x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25891.png"
+ },
+ {
+  "id": "583339f00bfb5445",
+  "name": "迷魂弹",
+  "job": "炸弹转化",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "材料ae72 x8、材料0d81 x7、材料2db0 x7、赤松 x12、材料acbe x20",
+  "img": "https://www.93moli.com.co/assets/img/item/99519.png"
+ },
+ {
+  "id": "0479f5484fed3156",
+  "name": "米斯特汀之弓",
+  "job": "造弓",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料5cf9 x19、材料0d81 x15、茱萸木 x20、琵琶木 x20、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20901.png"
+ },
+ {
+  "id": "36222a0a4e9e8422",
+  "name": "魔晶之杖",
+  "job": "造杖",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料5cf9 x7、茱萸木 x20、铁杉 x20、琵琶木 x20、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20700.png"
+ },
+ {
+  "id": "83708994cf819d56",
+  "name": "骑士枪",
+  "job": "造枪",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、材料bd0d x15、铁杉 x20、琵琶木 x20、材料2db0 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/20414.png"
+ },
+ {
+  "id": "9b9321955c1264c9",
+  "name": "球锷小刀",
+  "job": "造小刀",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x7、铁杉 x20、琵琶木 x20、材料0d81 x8、材料acbe x8",
+  "img": "https://www.93moli.com.co/assets/img/item/21077.png"
+ },
+ {
+  "id": "24736f06043a0ef0",
+  "name": "忍者飞镖",
+  "job": "造小刀",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料5cf9 x6、材料ae72 x5、材料2db0 x5、铁杉 x20、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21100.png"
+ },
+ {
+  "id": "75052e97aace09f8",
+  "name": "睿智铃铛",
+  "job": "宠物饰品",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料0d81 x5、材料acbe x10、铁杉 x20、果梨 x15、桃木 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/98200.png"
+ },
+ {
+  "id": "5e5ee1b9404d9685",
+  "name": "杀手长弓",
+  "job": "造弓",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料7e6a x5、铁杉 x20、材料ae72 x9、琵琶木 x20、材料0d81 x11",
+  "img": "https://www.93moli.com.co/assets/img/item/20813.png"
+ },
+ {
+  "id": "2741cdf8be889e33",
+  "name": "生命力回复药（300）",
+  "job": "制药",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "蝴蝶花 x15、果梨 x15、桃木 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/26225.png"
+ },
+ {
+  "id": "e27b1504f66f1808",
+  "name": "圣骑士之盔",
+  "job": "造头盔",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "茱萸木 x20、材料0d81 x4、材料ae72 x4、材料5cf9 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21508.png"
+ },
+ {
+  "id": "89ae50258fac3b31",
+  "name": "圣堂之袍",
+  "job": "制长袍",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料1c8a x5、鹿皮 x20、材料ae72 x5、材料0652 x15、琵琶木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21723.png"
+ },
+ {
+  "id": "8ccbb55e3f532ede",
+  "name": "圣者之盾",
+  "job": "造盾",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料5cf9 x3、材料ae72 x2、材料0d81 x2、材料2db0 x2、茱萸木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25102.png"
+ },
+ {
+  "id": "dbbee97a7b38cf54",
+  "name": "士兵护衣",
+  "job": "制衣服",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料bd0d x5、材料05ee x10、材料acbe x5、材料2db0 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21657.png"
+ },
+ {
+  "id": "16f1c424f91521ec",
+  "name": "双刃小刀",
+  "job": "造小刀",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x8、铁杉 x20、材料0d81 x7、材料2db0 x7、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21047.png"
+ },
+ {
+  "id": "37ac35cf35ad0628",
+  "name": "索状铠甲",
+  "job": "造铠",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x5、材料bd0d x5、材料ae72 x8、材料0d81 x10、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21633.png"
+ },
+ {
+  "id": "19e828190730d414",
+  "name": "钛金耳饰",
+  "job": "饰品铸造",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "材料0652 x1、钛矿石 x2、材料0d81 x5、铁杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/27704.png"
+ },
+ {
+  "id": "f53b4fc869cf2a11",
+  "name": "特制舞鞋",
+  "job": "制鞋",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料5cf9 x3、材料ae72 x2、材料0d81 x2、材料2db0 x3、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21905.png"
+ },
+ {
+  "id": "12916806a2fd7af4",
+  "name": "维京鞋",
+  "job": "制鞋",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x7、鹿皮 x20、材料bd0d x5、材料ae72 x5、材料0d81 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21846.png"
+ },
+ {
+  "id": "b6db260c665d508a",
+  "name": "蜥蜴盾",
+  "job": "造盾",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x6、材料bd0d x5、材料ae72 x4、材料0d81 x3、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25022.png"
+ },
+ {
+  "id": "6889c436658c7fac",
+  "name": "蜥蜴鞋",
+  "job": "制鞋",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料bd0d x5、材料7e6a x6、材料ae72 x6、材料0d81 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21818.png"
+ },
+ {
+  "id": "f48c317ede5efc5e",
+  "name": "蜥蜴靴",
+  "job": "制长靴",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x10、材料7e6a x3、材料05ee x3、材料0d81 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21868.png"
+ },
+ {
+  "id": "d4250331d65b67a5",
+  "name": "蜥蜴长靴",
+  "job": "制长靴",
+  "lv": 5,
+  "npc": "耗 45 MP",
+  "materials": "材料05ee x5、材料ae72 x5、材料0d81 x4、材料acbe x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21830.png"
+ },
+ {
+  "id": "01c77ab50e4071de",
+  "name": "星鳗饭团",
+  "job": "料理",
+  "lv": 5,
+  "npc": "耗 10 MP",
+  "materials": "盐 x20、酱油 x20、米 x20、海苔 x20、星鳗 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26602.png"
+ },
+ {
+  "id": "6c399235453d31bf",
+  "name": "偃月刀",
+  "job": "造枪",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、材料5cf9 x5、茱萸木 x20、铁杉 x20、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20501.png"
+ },
+ {
+  "id": "6638a8c1107abe74",
+  "name": "翼鹿回力镖",
+  "job": "造投掷武器",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、材料7e6a x15、铁杉 x20、琵琶木 x20、材料acbe x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21209.png"
+ },
+ {
+  "id": "4422af92a436383c",
+  "name": "运动颈圈",
+  "job": "宠物项圈",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料0d81 x20、材料acbe x20、材料0652 x20、琵琶木 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98160.png"
+ },
+ {
+  "id": "e27030fa81d69929",
+  "name": "长锷剑",
+  "job": "铸剑",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料9ee4 x8、材料bd0d x7、材料0d81 x8、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20094.png"
+ },
+ {
+  "id": "ccf737723c45b61e",
+  "name": "长型金属铠甲",
+  "job": "造铠",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x5、材料bd0d x10、材料ae72 x7、铁杉 x20、材料0d81 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21642.png"
+ },
+ {
+  "id": "931bb8100cb9f82c",
+  "name": "治愈之袍",
+  "job": "制长袍",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料5cf9 x4、材料ae72 x4、材料05ee x3、材料0652 x7、茱萸木 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/21738.png"
+ },
+ {
+  "id": "86658c92c2c12d21",
+  "name": "钻宝雷格之斧",
+  "job": "造斧",
+  "lv": 5,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、材料5cf9 x7、材料ae72 x7、材料2db0 x2、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20231.png"
+ },
+ {
+  "id": "4261d8f3e6f5b8a5",
+  "name": "巴比克头盔",
+  "job": "造头盔",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料0d81 x5、材料acbe x5、材料2db0 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/21405.png"
+ },
+ {
+  "id": "009927c64977d562",
+  "name": "炒面面包",
+  "job": "料理",
+  "lv": 6,
+  "npc": "耗 10 MP",
+  "materials": "法国面包 x1、炒面 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26705.png"
+ },
+ {
+  "id": "0fd449dfe7dde6ac",
+  "name": "赤龙手甲",
+  "job": "宠物装甲",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x5、材料05ee x10、材料acbe x20、黄月木 x5、铁杉 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/98186.png"
+ },
+ {
+  "id": "b19e007027ffa4e8",
+  "name": "臭弹",
+  "job": "炸弹转化",
+  "lv": 6,
+  "npc": "耗 10 MP",
+  "materials": "香水：深蓝九号 x1、材料0d81 x7、材料2db0 x8、赤松 x8、材料acbe x14",
+  "img": "https://www.93moli.com.co/assets/img/item/99520.png"
+ },
+ {
+  "id": "52c0ee3f00499557",
+  "name": "触角小刀",
+  "job": "造小刀",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "琵琶木 x20、赤松 x20、材料b426 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/21079.png"
+ },
+ {
+  "id": "7e060860d7c61cab",
+  "name": "大砍枪",
+  "job": "造枪",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x7、材料0d81 x8、琵琶木 x20、材料2db0 x10、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20422.png"
+ },
+ {
+  "id": "742888fcdc368c7c",
+  "name": "大型阔刃斧",
+  "job": "造斧",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x8、材料ae72 x10、材料0d81 x10、赤松 x20、材料b426 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/20252.png"
+ },
+ {
+  "id": "a7241e15cf34c6ad",
+  "name": "鸫回力镖",
+  "job": "造投掷武器",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "铁杉 x20、琵琶木 x20、赤松 x20、材料2db0 x17、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21220.png"
+ },
+ {
+  "id": "ef845f1715288124",
+  "name": "缎带铃铛",
+  "job": "宠物饰品",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料acbe x15、材料0652 x15、赤松 x20、番红花 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98201.png"
+ },
+ {
+  "id": "0d2ff29ac0213ad0",
+  "name": "风之盾",
+  "job": "造盾",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料ae72 x6、材料0d81 x6、材料2db0 x4、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25045.png"
+ },
+ {
+  "id": "5f54073fa1a0577d",
+  "name": "钢靴",
+  "job": "制长靴",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x20、材料2db0 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21802.png"
+ },
+ {
+  "id": "ecd965f636d83703",
+  "name": "钢制长靴",
+  "job": "制长靴",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料bd0d x8、材料ae72 x7、材料2db0 x7",
+  "img": "https://www.93moli.com.co/assets/img/item/21874.png"
+ },
+ {
+  "id": "8e30dab25a7ae25b",
+  "name": "黑暗颈圈",
+  "job": "宠物项圈",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x10、材料0d81 x20、材料acbe x20、材料0652 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98161.png"
+ },
+ {
+  "id": "57f3f1b3841929d6",
+  "name": "黑魔法之戒",
+  "job": "饰品铸造",
+  "lv": 6,
+  "npc": "耗 10 MP",
+  "materials": "材料b6ab x1、材料0d81 x3、材料ae72 x1、蚕丝 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/25876.png"
+ },
+ {
+  "id": "2337afc814a522a5",
+  "name": "灰烬晶石",
+  "job": "宠物晶石",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x5、材料0d81 x20、蝴蝶花 x15、番红花 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98241.png"
+ },
+ {
+  "id": "9bdf5f236a9cfde1",
+  "name": "巨弓",
+  "job": "造弓",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "铁杉 x20、琵琶木 x20、材料0d81 x12、赤松 x20、材料2db0 x11",
+  "img": "https://www.93moli.com.co/assets/img/item/20874.png"
+ },
+ {
+  "id": "64900b3a4bebb340",
+  "name": "狂风炸弹",
+  "job": "炸弹转化",
+  "lv": 6,
+  "npc": "耗 10 MP",
+  "materials": "材料b426 x12、琵琶木 x12、赤松 x20、材料e1b6 x30",
+  "img": "https://www.93moli.com.co/assets/img/item/99521.png"
+ },
+ {
+  "id": "fbb433d5ea9d5940",
+  "name": "阔刃小刀",
+  "job": "造小刀",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x8、材料0d81 x7、琵琶木 x20、材料2db0 x8、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21047.png"
+ },
+ {
+  "id": "19addb14b817669d",
+  "name": "蓝羽发簪",
+  "job": "饰品铸造",
+  "lv": 6,
+  "npc": "耗 10 MP",
+  "materials": "材料9311 x1、材料2db0 x3、材料ae72 x1、钛矿石 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/27246.png"
+ },
+ {
+  "id": "3c147c80144fc5bb",
+  "name": "利刃头盔",
+  "job": "造头盔",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料acbe x5、材料0d81 x5、材料0652 x5、材料2db0 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21424.png"
+ },
+ {
+  "id": "80188e366956728d",
+  "name": "骑士鞋",
+  "job": "制鞋",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "鹿皮 x20、材料bd0d x10、材料ae72 x8、材料2db0 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21854.png"
+ },
+ {
+  "id": "5dfee8737258fa35",
+  "name": "青铜帽子",
+  "job": "制帽子",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料deae x15、材料05ee x14、番红花 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21448.png"
+ },
+ {
+  "id": "1f8120c7c455cacc",
+  "name": "热血围巾",
+  "job": "宠物服装",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x8、材料bd0d x8、材料05ee x10、赤松 x8、鹿皮 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98211.png"
+ },
+ {
+  "id": "a93c01ffc47005b2",
+  "name": "蛇狮回力镖",
+  "job": "造投掷武器",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、铁杉 x20、琵琶木 x20、赤松 x20、材料2db0 x17",
+  "img": "https://www.93moli.com.co/assets/img/item/21221.png"
+ },
+ {
+  "id": "057ac26904eb920c",
+  "name": "神圣之杖",
+  "job": "造杖",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "铁杉 x20、琵琶木 x20、赤松 x20、材料2db0 x17、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20646.png"
+ },
+ {
+  "id": "0cd35dfbcaa04080",
+  "name": "生命力回复药（400）",
+  "job": "制药",
+  "lv": 6,
+  "npc": "耗 10 MP",
+  "materials": "果梨 x10、桃木 x15、番红花 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/26225.png"
+ },
+ {
+  "id": "636a6ac27b205390",
+  "name": "圣者之袍",
+  "job": "制长袍",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料05ee x13、材料0d81 x10、材料0652 x5、赤松 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21711.png"
+ },
+ {
+  "id": "20124f5562e6965e",
+  "name": "狮子盾",
+  "job": "造盾",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料bd0d x8、材料0d81 x4、琵琶木 x20、赤松 x20、材料b426 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/25035.png"
+ },
+ {
+  "id": "2f51110d2e9f2e6e",
+  "name": "寿喜锅",
+  "job": "料理",
+  "lv": 6,
+  "npc": "耗 10 MP",
+  "materials": "葱 x20、酱油 x20、盐 x20、牛肉 x20、砂糖 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26704.png"
+ },
+ {
+  "id": "fc05fa22e337d5f5",
+  "name": "双刃阔剑",
+  "job": "铸剑",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x6、材料0d81 x10、琵琶木 x20、材料2db0 x10、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20058.png"
+ },
+ {
+  "id": "c75da3bc417a9639",
+  "name": "索锥上衣",
+  "job": "制衣服",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料9ee4 x15、材料05ee x10、材料0d81 x5、材料2db0 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21678.png"
+ },
+ {
+  "id": "16c0f31d60309d60",
+  "name": "铁板半身甲",
+  "job": "造铠",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x6、材料ae72 x6、材料0d81 x6、材料2db0 x10、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21643.png"
+ },
+ {
+  "id": "cdc890391c6c7d00",
+  "name": "弯月大战斧",
+  "job": "造斧",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、材料ae72 x10、材料0d81 x10、材料2db0 x6、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20213.png"
+ },
+ {
+  "id": "6dc99a728a967530",
+  "name": "元素之杖",
+  "job": "造杖",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、铁杉 x20、琵琶木 x20、赤松 x20、材料2db0 x16",
+  "img": "https://www.93moli.com.co/assets/img/item/20645.png"
+ },
+ {
+  "id": "5a415b5355c6bcd5",
+  "name": "战斗鞋",
+  "job": "制鞋",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x20、材料2db0 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21805.png"
+ },
+ {
+  "id": "56d8d366896a549a",
+  "name": "战斗长袍",
+  "job": "制长袍",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料05ee x20、材料acbe x6、材料2db0 x5、赤松 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21708.png"
+ },
+ {
+  "id": "7ed2d3d02b50c393",
+  "name": "长格斗弓",
+  "job": "造弓",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "琵琶木 x20、材料0d81 x13、赤松 x20、材料2db0 x12、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20820.png"
+ },
+ {
+  "id": "de6fa69e006bc98e",
+  "name": "长尖枪",
+  "job": "造枪",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "铁杉 x20、材料0d81 x9、材料2db0 x10、赤松 x20、材料b426 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/20435.png"
+ },
+ {
+  "id": "2b86bf1da4dd2674",
+  "name": "长索锥衣",
+  "job": "制衣服",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "鹿皮 x20、材料9ee4 x10、材料bd0d x7、材料05ee x10、材料2db0 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21694.png"
+ },
+ {
+  "id": "cbe768eebe139772",
+  "name": "重铁板甲",
+  "job": "造铠",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x5、材料ae72 x5、材料0d81 x5、琵琶木 x20、材料2db0 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21607.png"
+ },
+ {
+  "id": "e7729abb5ea46906",
+  "name": "猪牙剑",
+  "job": "铸剑",
+  "lv": 6,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x10、材料ae72 x10、铁杉 x20、琵琶木 x20、材料2db0 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/20012.png"
+ },
+ {
+  "id": "22545de4015f335a",
+  "name": "装饰着花的帽子",
+  "job": "制帽子",
+  "lv": 6,
+  "npc": "耗 45 MP",
+  "materials": "柠檬草 x20、蝴蝶花 x20、果梨 x20、材料05ee x19、桃木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21443.png"
+ },
+ {
+  "id": "df6482b4d9833c22",
+  "name": "冰龙",
+  "job": "造投掷武器",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料e367 x1、钢骑之矿 x2、材料cd5f x2、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26320.png"
+ },
+ {
+  "id": "6b98243307965598",
+  "name": "超大皇帝斧",
+  "job": "造斧",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料788c x1、材料ae72 x20、材料2db0 x10、材料b426 x10、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20245.png"
+ },
+ {
+  "id": "a70de576f8e73824",
+  "name": "超级衣服",
+  "job": "制衣服",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料6b07 x1、材料05ee x20、材料43ca x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21671.png"
+ },
+ {
+  "id": "0cf0f4791e72be47",
+  "name": "沉著围巾",
+  "job": "宠物服装",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料bd0d x10、材料0652 x10、材料43ca x5、赤松 x10、材料6b07 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/98212.png"
+ },
+ {
+  "id": "77bbf6258bb37129",
+  "name": "催泪弹",
+  "job": "炸弹转化",
+  "lv": 7,
+  "npc": "耗 10 MP",
+  "materials": "材料b426 x16、赤松 x20、百里香 x20、材料43ca x8、材料7f80 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/99522.png"
+ },
+ {
+  "id": "02ee80f45a93cb58",
+  "name": "催眠弹",
+  "job": "炸弹转化",
+  "lv": 7,
+  "npc": "耗 10 MP",
+  "materials": "材料2db0 x12、材料b426 x12、百里香 x20、赤松 x20、琵琶木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/99523.png"
+ },
+ {
+  "id": "e72914a1e0c56082",
+  "name": "大型双刃斧",
+  "job": "造斧",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x20、琵琶木 x20、材料2db0 x12、赤松 x20、材料b426 x6",
+  "img": "https://www.93moli.com.co/assets/img/item/20252.png"
+ },
+ {
+  "id": "10a8558b0bb4122e",
+  "name": "防守之盾",
+  "job": "造盾",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x5、材料bd0d x5、材料ae72 x5、材料2db0 x5、材料b426 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/25013.png"
+ },
+ {
+  "id": "72c502db7aa977ee",
+  "name": "钢制头盔",
+  "job": "造头盔",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "材料acbe x9、琵琶木 x20、材料2db0 x5、材料b426 x5、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21426.png"
+ },
+ {
+  "id": "0a08f48390af4728",
+  "name": "骨衣",
+  "job": "制衣服",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料05ee x5、材料2db0 x5、材料0652 x5、材料43ca x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21667.png"
+ },
+ {
+  "id": "ad4e8d8e1554beb0",
+  "name": "冠军之袍",
+  "job": "制长袍",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料788c x1、材料ae72 x10、材料2db0 x10、材料43ca x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21712.png"
+ },
+ {
+  "id": "99eb36bf3f68e2b8",
+  "name": "韩式泡菜饭",
+  "job": "料理",
+  "lv": 7,
+  "npc": "耗 10 MP",
+  "materials": "鸡蛋 x10、盐 x20、牛肉 x20、米 x20、辣椒 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26718.png"
+ },
+ {
+  "id": "cb2b9af7a8903fe4",
+  "name": "汉拉堤小刀",
+  "job": "造小刀",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料7f80 x1、材料acbe x10、赤松 x20、朴 x20、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21040.png"
+ },
+ {
+  "id": "aa395e8d7b3315f2",
+  "name": "黄金铠甲",
+  "job": "造铠",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料2f5b x1、材料ae72 x10、材料0d81 x10、材料2db0 x10、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21604.png"
+ },
+ {
+  "id": "d86c75a20c7b167c",
+  "name": "黄金之盾",
+  "job": "造盾",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "钢骑之矿 x1、材料0d81 x5、材料2db0 x5、材料b426 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/25016.png"
+ },
+ {
+  "id": "88b05cc5e122a7b0",
+  "name": "黄铜手甲",
+  "job": "宠物装甲",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x5、材料07e7 x10、材料0652 x10、赤松 x10、材料6ca7 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/98187.png"
+ },
+ {
+  "id": "b96215f0c335c7e7",
+  "name": "镜戒",
+  "job": "饰品铸造",
+  "lv": 7,
+  "npc": "耗 10 MP",
+  "materials": "材料07e7 x1、赤松 x20、材料0d81 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25827.png"
+ },
+ {
+  "id": "3a52876541fbc3de",
+  "name": "巨剑",
+  "job": "铸剑",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x1、材料ae72 x15、赤松 x20、材料2db0 x10、材料b426 x7",
+  "img": "https://www.93moli.com.co/assets/img/item/20094.png"
+ },
+ {
+  "id": "f6ab9dd13fd45d7a",
+  "name": "咖哩饭",
+  "job": "料理",
+  "lv": 7,
+  "npc": "耗 10 MP",
+  "materials": "葱 x20、鸡肉 x20、马铃薯 x20、米 x20、咖哩块 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26673.png"
+ },
+ {
+  "id": "fa8815cd6f70f7f7",
+  "name": "可爱的扁帽子",
+  "job": "制帽子",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "材料e729 x5、桃木 x20、百里香 x20、材料43ca x13",
+  "img": "https://www.93moli.com.co/assets/img/item/21462.png"
+ },
+ {
+  "id": "4406c01a933c3454",
+  "name": "可爱铃铛",
+  "job": "宠物饰品",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x10、材料acbe x15、材料43ca x10、赤松 x15、百里香 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/98202.png"
+ },
+ {
+  "id": "28ca0816c37df28d",
+  "name": "怒音之杖",
+  "job": "造杖",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "铁杉 x20、琵琶木 x20、赤松 x20、朴 x20、材料b426 x18",
+  "img": "https://www.93moli.com.co/assets/img/item/20605.png"
+ },
+ {
+  "id": "8892a8eee305ff0e",
+  "name": "破邪长弓",
+  "job": "造弓",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x10、材料0652 x6、材料b426 x10、朴 x20、材料788c x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20800.png"
+ },
+ {
+  "id": "ac647f74c75368f3",
+  "name": "祈愿之符",
+  "job": "饰品铸造",
+  "lv": 7,
+  "npc": "耗 10 MP",
+  "materials": "材料ac7f x1、材料acbe x10、材料b426 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26580.png"
+ },
+ {
+  "id": "048cf1d50bd17c32",
+  "name": "骑士头盔",
+  "job": "造头盔",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "钢骑之矿 x1、材料0d81 x8、材料2db0 x4、材料0652 x4、材料b426 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21406.png"
+ },
+ {
+  "id": "76d4df745ea5c7e0",
+  "name": "闪光回力镖",
+  "job": "造投掷武器",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x1、赤松 x20、材料2db0 x8、朴 x20、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21214.png"
+ },
+ {
+  "id": "15065c171fb9fb65",
+  "name": "生命力回复药（500）",
+  "job": "制药",
+  "lv": 7,
+  "npc": "耗 10 MP",
+  "materials": "果梨 x5、桃木 x13、番红花 x15、百里香 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/26233.png"
+ },
+ {
+  "id": "0d819a4807a400c3",
+  "name": "时之袍",
+  "job": "制长袍",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料05ee x5、材料0d81 x5、材料43ca x10、材料b426 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21729.png"
+ },
+ {
+  "id": "f1934877591f90ef",
+  "name": "实战铠甲",
+  "job": "造铠",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x20、材料0d81 x5、材料2db0 x5、赤松 x20、材料b426 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/21649.png"
+ },
+ {
+  "id": "84d0d61bf4d98b9a",
+  "name": "淑女帽",
+  "job": "制帽子",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "材料6ca7 x5、材料acbe x10、材料0652 x10、百里香 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21446.png"
+ },
+ {
+  "id": "696009ffe4ed1542",
+  "name": "双刃枪",
+  "job": "造枪",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x1、材料2db0 x10、赤松 x20、朴 x20、材料b426 x14",
+  "img": "https://www.93moli.com.co/assets/img/item/20434.png"
+ },
+ {
+  "id": "dd4f29f03554a05a",
+  "name": "水晶靴",
+  "job": "制长靴",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x10、材料0d81 x8、材料b426 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21804.png"
+ },
+ {
+  "id": "bcb3d1e1ba360472",
+  "name": "水龙的小刀",
+  "job": "造小刀",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料b102 x1、钢骑之矿 x2、材料cd5f x2、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26324.png"
+ },
+ {
+  "id": "74775bb2442e07f3",
+  "name": "水龙法袍",
+  "job": "制长袍",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料44f7 x1、钢骑之矿 x2、材料cd5f x2、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26345.png"
+ },
+ {
+  "id": "93873311d0c2e046",
+  "name": "水龙料理",
+  "job": "料理",
+  "lv": 7,
+  "npc": "耗 20 MP",
+  "materials": "材料7580 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26364.png"
+ },
+ {
+  "id": "4862a334d67a394c",
+  "name": "水龙之盾",
+  "job": "造盾",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料00d9 x1、钢骑之矿 x2、材料cd5f x2、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26356.png"
+ },
+ {
+  "id": "6a966063685e36e0",
+  "name": "水龙之服",
+  "job": "制衣服",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料4f08 x1、钢骑之矿 x2、材料cd5f x2、百里香 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26340.png"
+ },
+ {
+  "id": "11e44347a11f272a",
+  "name": "水龙之斧",
+  "job": "造斧",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料d021 x1、钢骑之矿 x2、材料cd5f x2、材料b426 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26304.png"
+ },
+ {
+  "id": "3e08f040cbbf520c",
+  "name": "水龙之弓",
+  "job": "造弓",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料af44 x1、钢骑之矿 x2、材料cd5f x2、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26312.png"
+ },
+ {
+  "id": "c9f95be204479981",
+  "name": "水龙之剑",
+  "job": "铸剑",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料5897 x1、钢骑之矿 x2、材料cd5f x2、材料b426 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26300.png"
+ },
+ {
+  "id": "b5c8a6f2587ed0e2",
+  "name": "水龙之铠",
+  "job": "造铠",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料fd3c x1、钢骑之矿 x2、材料cd5f x2、材料b426 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26336.png"
+ },
+ {
+  "id": "2d30c6b0e5802790",
+  "name": "水龙之盔",
+  "job": "造头盔",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料bd9e x1、钢骑之矿 x2、材料cd5f x2、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26328.png"
+ },
+ {
+  "id": "907d3b077962fa43",
+  "name": "水龙之帽",
+  "job": "制帽子",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料fa0f x1、钢骑之矿 x2、材料cd5f x2、百里香 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26332.png"
+ },
+ {
+  "id": "081651c0b0990522",
+  "name": "水龙之枪",
+  "job": "造枪",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料bf50 x1、钢骑之矿 x2、材料cd5f x2、材料b426 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26308.png"
+ },
+ {
+  "id": "90951766d4181121",
+  "name": "水龙之鞋",
+  "job": "制鞋",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料601d x1、钢骑之矿 x2、材料cd5f x2、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26352.png"
+ },
+ {
+  "id": "b8f46454329fe771",
+  "name": "水龙之靴",
+  "job": "制长靴",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料ead9 x1、钢骑之矿 x2、材料cd5f x2、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26348.png"
+ },
+ {
+  "id": "5cf5c92479381350",
+  "name": "水龙之药",
+  "job": "制药",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料03f0 x1、百里香 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26360.png"
+ },
+ {
+  "id": "30090e75368d4925",
+  "name": "水龙之杖",
+  "job": "造杖",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料ea5e x1、钢骑之矿 x2、材料cd5f x2、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26316.png"
+ },
+ {
+  "id": "a03ff520107c5251",
+  "name": "甜美颈圈",
+  "job": "宠物项圈",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x20、材料0652 x20、朴 x20、钢骑之矿 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/98162.png"
+ },
+ {
+  "id": "f2ae22ccab904bb3",
+  "name": "蝎枪",
+  "job": "造枪",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、材料bd0d x15、材料2db0 x10、朴 x20、材料b426 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/20447.png"
+ },
+ {
+  "id": "fc4c0336acd3b0ee",
+  "name": "凶杀刀",
+  "job": "造小刀",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "铁杉 x20、赤松 x20、材料2db0 x10、朴 x20、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21048.png"
+ },
+ {
+  "id": "cf5b197474f19391",
+  "name": "雄翼牛回力镖",
+  "job": "造投掷武器",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "琵琶木 x20、材料0d81 x10、赤松 x20、朴 x20、材料b426 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21222.png"
+ },
+ {
+  "id": "9c995513aa0a2f40",
+  "name": "焰苗晶石",
+  "job": "宠物晶石",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x10、材料2db0 x20、材料b426 x20、百里香 x25",
+  "img": "https://www.93moli.com.co/assets/img/item/98152.png"
+ },
+ {
+  "id": "f5ea6270a3c00d5f",
+  "name": "妖精鞋",
+  "job": "制鞋",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "材料ae72 x5、材料2db0 x5、材料b426 x5、材料43ca x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21868.png"
+ },
+ {
+  "id": "fd22945908f68d69",
+  "name": "银靴",
+  "job": "制长靴",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "钢骑之矿 x1、材料0d81 x5、材料2db0 x5、材料b426 x7",
+  "img": "https://www.93moli.com.co/assets/img/item/21899.png"
+ },
+ {
+  "id": "d9c9f8eb09a2109b",
+  "name": "隐者之杖",
+  "job": "造杖",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "琵琶木 x20、材料2db0 x12、赤松 x20、朴 x20、材料b426 x9",
+  "img": "https://www.93moli.com.co/assets/img/item/20615.png"
+ },
+ {
+  "id": "b68cd3c387e227c0",
+  "name": "月光之弓",
+  "job": "造弓",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "琵琶木 x20、材料2db0 x8、赤松 x20、材料b426 x16、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20804.png"
+ },
+ {
+  "id": "9b5c776836bd13e9",
+  "name": "长军刀",
+  "job": "铸剑",
+  "lv": 7,
+  "npc": "耗 60 MP",
+  "materials": "印度轻木 x20、材料bd0d x10、材料0d81 x13、材料b426 x11、朴 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20064.png"
+ },
+ {
+  "id": "240a213336990844",
+  "name": "紫水晶鞋",
+  "job": "制鞋",
+  "lv": 7,
+  "npc": "耗 45 MP",
+  "materials": "材料3fc1 x1、材料bd0d x5、材料0d81 x5、材料b426 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/21828.png"
+ },
+ {
+  "id": "3830452c03a9050e",
+  "name": "白金鞋",
+  "job": "制鞋",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料ae72 x5、材料2db0 x5、材料07e7 x5、材料6f34 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21832.png"
+ },
+ {
+  "id": "8ab98fc1af30b5e0",
+  "name": "标准长靴+",
+  "job": "制长靴",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料07e7 x10、材料c04b x5、材料5c69 x20、永久冰石 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21804.png"
+ },
+ {
+  "id": "bc6d4ce81db8cf33",
+  "name": "博流盖尔头盔",
+  "job": "造头盔",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料788c x5、材料0652 x5、材料b426 x5、朴 x20、材料07e7 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21450.png"
+ },
+ {
+  "id": "b5739e05e4328f39",
+  "name": "步兵战衣",
+  "job": "制衣服",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、材料05ee x10、材料0652 x10、材料07e7 x5、材料6f34 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21677.png"
+ },
+ {
+  "id": "aae547ce20809ec3",
+  "name": "赤狮回力镖",
+  "job": "造投掷武器",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、铁杉 x20、材料acbe x10、朴 x20、材料07e7 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21244.png"
+ },
+ {
+  "id": "29b17b7efb2d40f6",
+  "name": "大型双刃斧+",
+  "job": "造斧",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x20、材料07e7 x12、杉 x20、永久冰石 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20252.png"
+ },
+ {
+  "id": "b9e1b100f1b7ba53",
+  "name": "东方长刺枪",
+  "job": "造枪",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、材料2db0 x9、材料b426 x9、材料07e7 x10、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20485.png"
+ },
+ {
+  "id": "662381fcf4957f1a",
+  "name": "毒气弹",
+  "job": "炸弹转化",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "材料07e7 x18、朴 x20、铁杉 x10、摩斯蜥蜴 x1、材料c04b x12",
+  "img": "https://www.93moli.com.co/assets/img/item/99525.png"
+ },
+ {
+  "id": "2590453284867aec",
+  "name": "恶魔之杖",
+  "job": "造杖",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "赤松 x20、朴 x20、材料b426 x10、杉 x20、材料07e7 x7",
+  "img": "https://www.93moli.com.co/assets/img/item/20669.png"
+ },
+ {
+  "id": "284ae3745eaf5ee3",
+  "name": "防御之盾+",
+  "job": "造盾",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料b426 x9、材料07e7 x10、杉 x20、永久冰石 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25013.png"
+ },
+ {
+  "id": "beac52bcf00a0d05",
+  "name": "芙蕾雅之靴",
+  "job": "制长靴",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料2ef9 x1、材料b426 x10、材料43ca x5、材料07e7 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21872.png"
+ },
+ {
+  "id": "2063c1f6fd95e366",
+  "name": "钢制头盔+",
+  "job": "造头盔",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料b426 x7、材料07e7 x5、杉 x20、永久冰石 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21426.png"
+ },
+ {
+  "id": "d36048383d741e2d",
+  "name": "古传小刀",
+  "job": "造小刀",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "黄月木 x20、铁杉 x20、赤松 x20、朴 x20、材料07e7 x14",
+  "img": "https://www.93moli.com.co/assets/img/item/21011.png"
+ },
+ {
+  "id": "e474ed268b4e2762",
+  "name": "怪异铃铛",
+  "job": "宠物饰品",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x10、材料6f34 x15、朴 x10、百里香 x10、瞿麦 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/98203.png"
+ },
+ {
+  "id": "ef5e6238893a62b4",
+  "name": "光明短杖",
+  "job": "造杖",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x10、赤松 x20、朴 x20、材料b426 x12、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20667.png"
+ },
+ {
+  "id": "c1fc435b3f8bcd93",
+  "name": "红羽发簪",
+  "job": "饰品铸造",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "材料b035 x1、材料2db0 x3、材料07e7 x1、钛矿石 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/27248.png"
+ },
+ {
+  "id": "30c40f7da89df4ba",
+  "name": "护身短剑",
+  "job": "铸剑",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、材料deae x15、材料2db0 x16、材料b426 x13、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20076.png"
+ },
+ {
+  "id": "73c63f1a164787e4",
+  "name": "火灵晶石",
+  "job": "宠物晶石",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x10、材料b426 x20、材料8c59 x20、百里香 x30",
+  "img": "https://www.93moli.com.co/assets/img/item/98153.png"
+ },
+ {
+  "id": "b018d0b2c2d45328",
+  "name": "疾风之衣",
+  "job": "制衣服",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料f4aa x50、材料6ca7 x50、材料e729 x50、材料e1b6 x50、材料6f34 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21674.png"
+ },
+ {
+  "id": "b0d1f5d9e3c306b2",
+  "name": "疾速短刀+",
+  "job": "造小刀",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x12、朴 x20、杉 x20、湿地毒蛇 x10、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21048.png"
+ },
+ {
+  "id": "f8beefc195364d48",
+  "name": "洁净之袍+",
+  "job": "制长袍",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x5、材料c04b x20、材料5c69 x10、魔法红萝卜 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21729.png"
+ },
+ {
+  "id": "cec9d35f5fa20fff",
+  "name": "精致高跟鞋",
+  "job": "制鞋",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料e788 x1、材料b426 x10、材料07e7 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21841.png"
+ },
+ {
+  "id": "da83499097ba6939",
+  "name": "镜之盾",
+  "job": "造盾",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料bd0d x6、材料ae72 x6、材料07e7 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/25087.png"
+ },
+ {
+  "id": "7fbf18131eb9cf77",
+  "name": "军帽",
+  "job": "制帽子",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料05ee x5、材料acbe x5、材料43ca x10、瞿麦 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21467.png"
+ },
+ {
+  "id": "0d6690f5ee6c8067",
+  "name": "可爱的扁帽子+",
+  "job": "制帽子",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料e729 x10、百里香 x20、瞿麦 x20、魔法红萝卜 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21462.png"
+ },
+ {
+  "id": "2b58e2332c674bff",
+  "name": "阔刃枪",
+  "job": "造枪",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "铁杉 x20、琵琶木 x20、赤松 x20、朴 x20、材料07e7 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20435.png"
+ },
+ {
+  "id": "06de6e0e0f94b4c6",
+  "name": "力量之盾",
+  "job": "造盾",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料cd5f x1、材料07e7 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25084.png"
+ },
+ {
+  "id": "e09360fbec430b42",
+  "name": "流水之靴",
+  "job": "制长靴",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x4、材料ae72 x4、材料43ca x5、材料07e7 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21887.png"
+ },
+ {
+  "id": "9abe079d8684552c",
+  "name": "落雷权杖+",
+  "job": "造杖",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x15、朴 x20、杉 x20、湿地毒蛇 x10、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20605.png"
+ },
+ {
+  "id": "4d26d56c7edaa9da",
+  "name": "铆钉头盔",
+  "job": "造头盔",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料9ee4 x10、材料43ca x5、材料07e7 x5、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21436.png"
+ },
+ {
+  "id": "4dbe021f1cfdf9a6",
+  "name": "魅惑的哈密瓜面包",
+  "job": "料理",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "小麦粉 x20、牛奶 x20、砂糖 x20、阿巴尼斯哈密瓜 x3、魔法红萝卜 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26665.png"
+ },
+ {
+  "id": "3980dcd20d61c7a2",
+  "name": "米诺陶斯战斧",
+  "job": "造斧",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、材料ae72 x10、材料b426 x10、材料07e7 x10、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20230.png"
+ },
+ {
+  "id": "5d8efd1b6b804f87",
+  "name": "牛排",
+  "job": "料理",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "盐 x20、胡椒 x10、马铃薯 x10、高级奶油 x20、霜降牛肉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26712.png"
+ },
+ {
+  "id": "b38a9f7424244309",
+  "name": "螃蟹锅",
+  "job": "料理",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "葱 x20、酱油 x20、马铃薯 x20、辣椒 x20、螃蟹 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26706.png"
+ },
+ {
+  "id": "cb6b53a93381a85f",
+  "name": "切肉小刀",
+  "job": "造小刀",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、赤松 x20、朴 x20、材料b426 x20、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21065.png"
+ },
+ {
+  "id": "817889cd3928aca5",
+  "name": "青龙手甲",
+  "job": "宠物装甲",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x10、材料05ee x10、材料acbe x20、材料43ca x10、材料e729 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/98188.png"
+ },
+ {
+  "id": "e56839a8968a5812",
+  "name": "轻短铠甲+",
+  "job": "造铠",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x13、材料07e7 x15、朴 x10、永久冰石 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21649.png"
+ },
+ {
+  "id": "485ac2b3daa17e79",
+  "name": "烧夷弹",
+  "job": "炸弹转化",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "材料e123 x1、孟宗竹 x20、魔法红萝卜 x10、材料e729 x9、材料c04b x6",
+  "img": "https://www.93moli.com.co/assets/img/item/99526.png"
+ },
+ {
+  "id": "3fc011c7da771dd3",
+  "name": "生命力回复药（600）",
+  "job": "制药",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "苹果薄荷 x10、果梨 x10、番红花 x10、百里香 x20、瞿麦 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26233.png"
+ },
+ {
+  "id": "304fd3fe7449874b",
+  "name": "时髦避暑帽",
+  "job": "制帽子",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料64cf x1、番红花 x20、瞿麦 x20、材料6f34 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21465.png"
+ },
+ {
+  "id": "c47dba1d820753a5",
+  "name": "时尚围巾",
+  "job": "宠物服装",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x10、材料0652 x10、材料5c69 x10、杉 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98213.png"
+ },
+ {
+  "id": "d7444f5227f44136",
+  "name": "兽骨之衣+",
+  "job": "制衣服",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x13、材料0652 x15、材料5c69 x10、魔法红萝卜 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21667.png"
+ },
+ {
+  "id": "bdbc5a714ab98a2d",
+  "name": "死神之袍",
+  "job": "制长袍",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料7f80 x1、材料05ee x5、材料0652 x5、材料6f34 x5、材料07e7 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21719.png"
+ },
+ {
+  "id": "8a657e864c863d95",
+  "name": "头目之帽",
+  "job": "制帽子",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料fa0f x2、钢骑之矿 x3、材料cd5f x3、香草 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26333.png"
+ },
+ {
+  "id": "cd48e431fd8f3819",
+  "name": "细柄短剑",
+  "job": "铸剑",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "枞 x20、赤松 x20、材料b426 x10、材料07e7 x13、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20001.png"
+ },
+ {
+  "id": "df0513dfcda472a1",
+  "name": "香草锦囊",
+  "job": "饰品铸造",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "香草 x20、单木 x20、材料0652 x1、材料6f34 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/99285.png"
+ },
+ {
+  "id": "22477c2031dd2d37",
+  "name": "香水：深蓝九号",
+  "job": "制药",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "魔法红萝卜 x20、湿地毒蛇 x10、瞿麦 x10、百里香 x10、材料6ca7 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/26206.png"
+ },
+ {
+  "id": "9c9d8254437ab967",
+  "name": "蝎枪+",
+  "job": "造枪",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x17、材料07e7 x13、杉 x20、永久冰石 x20、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20447.png"
+ },
+ {
+  "id": "3a4a2b477cd39d24",
+  "name": "新月斧",
+  "job": "造斧",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料0d81 x13、材料2db0 x10、赤松 x20、朴 x20、材料07e7 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/20210.png"
+ },
+ {
+  "id": "4069d4936ce6093b",
+  "name": "星星弹",
+  "job": "炸弹转化",
+  "lv": 8,
+  "npc": "耗 10 MP",
+  "materials": "材料b426 x20、赤松 x20、朴 x20、杉 x20、材料788c x1",
+  "img": "https://www.93moli.com.co/assets/img/item/99524.png"
+ },
+ {
+  "id": "0acc2ec808438107",
+  "name": "凶豹回力镖",
+  "job": "造投掷武器",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "赤松 x20、材料2db0 x10、朴 x20、材料b426 x12、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21224.png"
+ },
+ {
+  "id": "2b301d76754a3cbb",
+  "name": "熊翼回力镖+",
+  "job": "造投掷武器",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x15、朴 x20、杉 x20、湿地毒蛇 x10、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21222.png"
+ },
+ {
+  "id": "f73427efba1043bb",
+  "name": "妖精鞋+",
+  "job": "制鞋",
+  "lv": 8,
+  "npc": "耗 45 MP",
+  "materials": "材料b426 x5、材料07e7 x3、材料5c69 x17、湿地毒蛇 x10、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21868.png"
+ },
+ {
+  "id": "8a36c18ed9496839",
+  "name": "野兽之铠",
+  "job": "造铠",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料3dab x1、材料bd0d x15、赤松 x20、材料b426 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21616.png"
+ },
+ {
+  "id": "ce11f1dbc9af034d",
+  "name": "勇者之袍",
+  "job": "制长袍",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料05ee x5、材料0652 x5、材料2db0 x5、材料6f34 x5、材料07e7 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21714.png"
+ },
+ {
+  "id": "a4f2e384198a2bf2",
+  "name": "原始石弓",
+  "job": "造弓",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、材料2db0 x20、材料b426 x14、朴 x20、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20835.png"
+ },
+ {
+  "id": "16fd7d6a3f31c801",
+  "name": "月光之弓+",
+  "job": "造弓",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x20、朴 x20、杉 x20、湿地毒蛇 x10、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20804.png"
+ },
+ {
+  "id": "9a7b17dfe563f689",
+  "name": "长军刀+",
+  "job": "铸剑",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "杉 x20、永久冰石 x20、材料07e7 x18、材料b426 x18、蓝龙之鳞 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20064.png"
+ },
+ {
+  "id": "80407c431e9a9e24",
+  "name": "重金属铠甲",
+  "job": "造铠",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x20、材料b426 x10、材料07e7 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21630.png"
+ },
+ {
+  "id": "3531a1f120a48c7e",
+  "name": "重弦弓",
+  "job": "造弓",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "赤松 x20、材料b426 x11、朴 x20、杉 x20、材料07e7 x12",
+  "img": "https://www.93moli.com.co/assets/img/item/20816.png"
+ },
+ {
+  "id": "98901643c251fe6a",
+  "name": "自然颈圈",
+  "job": "宠物项圈",
+  "lv": 8,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x20、材料b426 x10、材料6f34 x20、杉 x10、永久冰石 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/98163.png"
+ },
+ {
+  "id": "8cd411f5dc23f814",
+  "name": "暗黑之斧",
+  "job": "造斧",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料a4a6 x1、材料8c59 x20、材料cf15 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26306.png"
+ },
+ {
+  "id": "81e6622d49f885de",
+  "name": "薄刃钩爪斧",
+  "job": "造斧",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x10、朴 x20、材料b426 x10、杉 x20、材料9feb x10",
+  "img": "https://www.93moli.com.co/assets/img/item/20259.png"
+ },
+ {
+  "id": "8ce2fd8ce01a4e25",
+  "name": "草薙剑",
+  "job": "铸剑",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料2370 x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26302.png"
+ },
+ {
+  "id": "475837a36524b0a7",
+  "name": "草薙剑",
+  "job": "铸剑",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料f837 x1、材料8c59 x20、材料cf15 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26302.png"
+ },
+ {
+  "id": "ac6b09464a0d51c7",
+  "name": "纯洁颈圈",
+  "job": "宠物项圈",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料cf15 x20、材料6f34 x20、丝柏 x20、材料cd5f x5",
+  "img": "https://www.93moli.com.co/assets/img/item/98164.png"
+ },
+ {
+  "id": "c58ace2a2d47123e",
+  "name": "醋饭寿司",
+  "job": "料理",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "海苔 x20、星鳗 x20、米 x20、螃蟹 x20、伊势虾 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26698.png"
+ },
+ {
+  "id": "7d518b614dd81dbe",
+  "name": "帝王之铠",
+  "job": "造铠",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料9feb x10、材料b426 x10、材料07e7 x10、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21631.png"
+ },
+ {
+  "id": "1bf4c55468591599",
+  "name": "翡翠手甲",
+  "job": "宠物装甲",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料9feb x15、材料6f34 x20、材料598d x10、朴 x5、材料3dab x1",
+  "img": "https://www.93moli.com.co/assets/img/item/98189.png"
+ },
+ {
+  "id": "5c3c5615484fe753",
+  "name": "丰年之穗",
+  "job": "饰品铸造",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "瞿麦 x20、材料8c59 x1、百里香 x20、材料2ef9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/27913.png"
+ },
+ {
+  "id": "12046688b39d259e",
+  "name": "佛利波罗",
+  "job": "造投掷武器",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料8ed2 x1、钢骑之矿 x4、材料cd5f x4、长木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26322.png"
+ },
+ {
+  "id": "445bdf3d7cd57604",
+  "name": "佛利波罗",
+  "job": "造投掷武器",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料b3a9 x1、单木 x20、长木 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26322.png"
+ },
+ {
+  "id": "1c49bd21106d2a6d",
+  "name": "钢硬巨剑",
+  "job": "铸剑",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料ae72 x10、琵琶木 x20、材料07e7 x10、材料9feb x10、钢骑之矿 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20090.png"
+ },
+ {
+  "id": "81f38f3070884b66",
+  "name": "钩爪枪",
+  "job": "造枪",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "琵琶木 x20、赤松 x20、朴 x20、杉 x20、材料9feb x15",
+  "img": "https://www.93moli.com.co/assets/img/item/20478.png"
+ },
+ {
+  "id": "347b9b87df376404",
+  "name": "豪华寿司组",
+  "job": "料理",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "鸡蛋 x20、酱油 x20、海苔 x20、伊势虾 x15、海胆 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/26634.png"
+ },
+ {
+  "id": "5fd0418dcb3063fb",
+  "name": "荷莱松之帽",
+  "job": "制帽子",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料915e x1、香草 x20、赛希尔叶 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26334.png"
+ },
+ {
+  "id": "b251f30913b859b9",
+  "name": "黑暗之袍",
+  "job": "制长袍",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料7e6a x5、材料0652 x5、材料6f34 x5、材料598d x8、材料9feb x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21713.png"
+ },
+ {
+  "id": "557b2e12b36ded31",
+  "name": "华丽小刀",
+  "job": "造小刀",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "赤松 x20、朴 x20、杉 x20、材料07e7 x20、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21018.png"
+ },
+ {
+  "id": "cfb2b50d7859a64a",
+  "name": "茴香环",
+  "job": "饰品铸造",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "材料cf15 x1、茴香 x20、杉 x20、钢骑之矿 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/25465.png"
+ },
+ {
+  "id": "b0470860d673ee18",
+  "name": "火龙之盾",
+  "job": "造盾",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料cd5f x3、钢骑之矿 x1、材料2db0 x5、材料9feb x10",
+  "img": "https://www.93moli.com.co/assets/img/item/25031.png"
+ },
+ {
+  "id": "8d621cb9b2a46d10",
+  "name": "精制长靴",
+  "job": "制长靴",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料07b1 x1、材料8c59 x20、材料cf15 x10、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26350.png"
+ },
+ {
+  "id": "e45ff849995d73f4",
+  "name": "力量之鞋",
+  "job": "制鞋",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料3fc1 x1、钢骑之矿 x2、材料43ca x10、材料9feb x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21850.png"
+ },
+ {
+  "id": "6a81569395eec9bc",
+  "name": "灵魂之弓",
+  "job": "造弓",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x2、材料07e7 x15、杉 x20、材料9feb x10、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20834.png"
+ },
+ {
+  "id": "240bcdfdee14de42",
+  "name": "灵隼之足",
+  "job": "制鞋",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料88ce x1、单木 x20、长木 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26354.png"
+ },
+ {
+  "id": "175b5852157ef26c",
+  "name": "龙盔",
+  "job": "造头盔",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "钢骑之矿 x1、材料788c x1、材料43ca x4、材料9feb x8、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21485.png"
+ },
+ {
+  "id": "a6aa0a2aea333771",
+  "name": "绿先生的内裤(外穿式)",
+  "job": "制衣服",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料b820 x1、钢骑之矿 x4、材料cd5f x4、赛希尔叶 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26342.png"
+ },
+ {
+  "id": "0f8d781e3c783b73",
+  "name": "魔术师之帽",
+  "job": "制帽子",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料cd5f x2、材料7e6a x20、瞿麦 x20、材料6f34 x10、茴香 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21500.png"
+ },
+ {
+  "id": "b0c4694ad05cbe29",
+  "name": "能源之袍",
+  "job": "制长袍",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料6cde x1、钢骑之矿 x4、材料cd5f x4、长木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26346.png"
+ },
+ {
+  "id": "7b16bdd422bfa5e4",
+  "name": "能源之袍",
+  "job": "制长袍",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料75b9 x1、单木 x20、长木 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26346.png"
+ },
+ {
+  "id": "8b86e50f0b2a7a99",
+  "name": "女神之衣",
+  "job": "制衣服",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料788c x1、材料cd5f x1、材料0652 x10、材料6f34 x10、材料598d x15",
+  "img": "https://www.93moli.com.co/assets/img/item/21675.png"
+ },
+ {
+  "id": "f1ccb3a5c514ce2f",
+  "name": "女战神的裤子",
+  "job": "制衣服",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料195c x1、香草 x20、赛希尔叶 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26342.png"
+ },
+ {
+  "id": "1deca1db0a69b16c",
+  "name": "平行弓",
+  "job": "造弓",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x15、朴 x20、材料07e7 x15、杉 x20、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20880.png"
+ },
+ {
+  "id": "7d3e8269aac6d2bf",
+  "name": "普利辛回力镖",
+  "job": "造投掷武器",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x1、材料cd5f x1、杉 x20、丝柏 x20、材料9feb x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21223.png"
+ },
+ {
+  "id": "49b3cb66084c6299",
+  "name": "漆黑之盾",
+  "job": "造盾",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料ae72 x5、材料b426 x5、材料07e7 x5、材料9feb x5",
+  "img": "https://www.93moli.com.co/assets/img/item/25034.png"
+ },
+ {
+  "id": "1c0546b4e7b3c4e2",
+  "name": "奇异香",
+  "job": "制药",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料b248 x1、印度轻木 x20、赛希尔叶 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26362.png"
+ },
+ {
+  "id": "630d5808d929dd2d",
+  "name": "燃烧晶石",
+  "job": "宠物晶石",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x20、材料9feb x20、瞿麦 x25、茴香 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98154.png"
+ },
+ {
+  "id": "565d5eea21408770",
+  "name": "神秘之鞋",
+  "job": "制鞋",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料0652 x5、材料b426 x5、材料9feb x4、材料598d x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21837.png"
+ },
+ {
+  "id": "33b882a1865e5999",
+  "name": "生命力回复药（800）",
+  "job": "制药",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "蝴蝶花 x5、番红花 x7、瞿麦 x5、茴香 x10、七叶树 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/26233.png"
+ },
+ {
+  "id": "35599c1f9c48e754",
+  "name": "圣杯之枪",
+  "job": "造枪",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料25f9 x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26310.png"
+ },
+ {
+  "id": "b4537fd3e8646c87",
+  "name": "圣杯之枪",
+  "job": "造枪",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料8e13 x1、材料8c59 x20、材料cf15 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26310.png"
+ },
+ {
+  "id": "d048f028a47cd554",
+  "name": "圣袍",
+  "job": "制长袍",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料788c x2、材料cd5f x1、材料acbe x10、材料598d x10、材料9feb x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21728.png"
+ },
+ {
+  "id": "d3ebd85032366303",
+  "name": "手里剑",
+  "job": "造小刀",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x1、材料788c x1、朴 x20、杉 x20、材料9feb x15",
+  "img": "https://www.93moli.com.co/assets/img/item/21218.png"
+ },
+ {
+  "id": "f089f984b675a21f",
+  "name": "水灵铃铛",
+  "job": "宠物饰品",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料9feb x5、材料6f34 x15、材料5c69 x10、丝柏 x15、瞿麦 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98204.png"
+ },
+ {
+  "id": "78e2cb996ba18168",
+  "name": "碎纸弹",
+  "job": "炸弹转化",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "材料8c59 x20、香草 x20、茴香 x16、苹果薄荷 x20、材料598d x16",
+  "img": "https://www.93moli.com.co/assets/img/item/99527.png"
+ },
+ {
+  "id": "478cd836c7430c32",
+  "name": "太阳短杖",
+  "job": "造杖",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "丝柏 x20、材料07e7 x15、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20603.png"
+ },
+ {
+  "id": "641de5ec4b9d8d84",
+  "name": "探险围巾",
+  "job": "宠物服装",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料05ee x10、材料acbe x10、材料0652 x10、材料598d x10、丝柏 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/98214.png"
+ },
+ {
+  "id": "b3fb7e9d36c141d9",
+  "name": "天狼星",
+  "job": "造弓",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料0959 x1、钢骑之矿 x4、材料cd5f x4、长木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26314.png"
+ },
+ {
+  "id": "1388f6b062347318",
+  "name": "天狼星",
+  "job": "造弓",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料1ac5 x1、单木 x20、长木 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26314.png"
+ },
+ {
+  "id": "076fbb30b8df4d38",
+  "name": "天使之翼",
+  "job": "造投掷武器",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "朴 x20、材料b426 x10、杉 x20、材料07e7 x10、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21213.png"
+ },
+ {
+  "id": "1e505b045b149ca5",
+  "name": "天使之杖",
+  "job": "造杖",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "丝柏 x20、材料07e7 x15、杉 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20685.png"
+ },
+ {
+  "id": "eb65bd7d478a367d",
+  "name": "土龙锅",
+  "job": "料理",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料b248 x1、材料ae07 x1、辣椒 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26747.png"
+ },
+ {
+  "id": "e3a238cd95ef03f8",
+  "name": "弯月长柄斧",
+  "job": "造斧",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料788c x2、材料0d81 x10、材料07e7 x10、材料9feb x10、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20208.png"
+ },
+ {
+  "id": "b65d67f9c9f08f5d",
+  "name": "亡灵铠甲",
+  "job": "造铠",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x5、材料9ee4 x20、材料b426 x10、材料07e7 x10、材料9feb x12",
+  "img": "https://www.93moli.com.co/assets/img/item/21615.png"
+ },
+ {
+  "id": "760e01590588a67e",
+  "name": "稀有料理9",
+  "job": "料理",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "材料a83f x1、土龙 x1、辣椒 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26747.png"
+ },
+ {
+  "id": "268258d4547673fc",
+  "name": "稀有鞋9",
+  "job": "制鞋",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料570b x1、钢骑之矿 x4、材料cd5f x4、长木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26354.png"
+ },
+ {
+  "id": "7b4b5293f6e35d71",
+  "name": "稀有药9",
+  "job": "制药",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料a83f x1、赛希尔叶 x20、印度轻木 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26362.png"
+ },
+ {
+  "id": "35ae4d6bd7d5485c",
+  "name": "稀有长靴9",
+  "job": "制长靴",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料d57c x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26350.png"
+ },
+ {
+  "id": "3183bf0078365391",
+  "name": "细刃重剑",
+  "job": "铸剑",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料9ee4 x10、材料2db0 x10、材料b426 x10、材料07e7 x10、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20040.png"
+ },
+ {
+  "id": "8db01713037a829e",
+  "name": "雪花弹",
+  "job": "炸弹转化",
+  "lv": 9,
+  "npc": "耗 10 MP",
+  "materials": "材料9feb x15、永久冰石 x12、杉 x20、钢骑之矿 x1、材料788c x1",
+  "img": "https://www.93moli.com.co/assets/img/item/99528.png"
+ },
+ {
+  "id": "d7ae19bd287a6dcf",
+  "name": "血腥王之盾",
+  "job": "造盾",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料00ce x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/26358.png"
+ },
+ {
+  "id": "a2b5aed163695a93",
+  "name": "血腥王之盾",
+  "job": "造盾",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料bfb2 x1、材料8c59 x20、材料cf15 x15、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26358.png"
+ },
+ {
+  "id": "1fb82f20803a904e",
+  "name": "亚尔提小刀",
+  "job": "造小刀",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料721c x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/26326.png"
+ },
+ {
+  "id": "9d150146bcbce90e",
+  "name": "亚尔提小刀",
+  "job": "造小刀",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料c0bc x1、材料8c59 x20、材料cf15 x10、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26326.png"
+ },
+ {
+  "id": "414339db1f84967c",
+  "name": "依古诺头盔",
+  "job": "造头盔",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料4671 x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/26330.png"
+ },
+ {
+  "id": "f52b742e24df5a7c",
+  "name": "依古诺头盔",
+  "job": "造头盔",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料04c6 x1、材料8c59 x20、材料cf15 x15、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26330.png"
+ },
+ {
+  "id": "cec9f5fce6f31b64",
+  "name": "勇者之衣",
+  "job": "制衣服",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "材料d3e9 x10、材料acbe x10、材料9feb x1、材料6f34 x5、材料598d x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21683.png"
+ },
+ {
+  "id": "03699704399790ab",
+  "name": "羽毛帽",
+  "job": "制帽子",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "鹿皮 x20、百里香 x20、材料43ca x6、材料6f34 x8、茴香 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21428.png"
+ },
+ {
+  "id": "ec8542f8f65a1e2e",
+  "name": "羽毛头盔",
+  "job": "造头盔",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料43ca x3、朴 x20、材料07e7 x3、杉 x20、材料9feb x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21451.png"
+ },
+ {
+  "id": "edea808066198fe8",
+  "name": "原始枪",
+  "job": "造枪",
+  "lv": 9,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x2、材料b426 x10、材料07e7 x10、材料9feb x10、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20444.png"
+ },
+ {
+  "id": "31ecfb6f5f9329f2",
+  "name": "钻石靴",
+  "job": "制长靴",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料2db0 x5、材料b426 x5、材料6f34 x5、材料9feb x4",
+  "img": "https://www.93moli.com.co/assets/img/item/21888.png"
+ },
+ {
+  "id": "0731cf857c246307",
+  "name": "钻石长靴",
+  "job": "制长靴",
+  "lv": 9,
+  "npc": "耗 45 MP",
+  "materials": "材料3fc1 x1、钢骑之矿 x2、材料07e7 x10、材料9feb x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21892.png"
+ },
+ {
+  "id": "c167961d1d450daf",
+  "name": "CEN-1088Prototype",
+  "job": "造杖",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料bacf x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26318.png"
+ },
+ {
+  "id": "082d9d1ff3143de5",
+  "name": "CEN-1088Prototype",
+  "job": "造杖",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料420f x1、材料8c59 x20、材料cf15 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26318.png"
+ },
+ {
+  "id": "dd19ec1fd02bfdb0",
+  "name": "PRAHS-08ZM",
+  "job": "造铠",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料530f x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26338.png"
+ },
+ {
+  "id": "1ee4e6c6e7b33f64",
+  "name": "PRAHS-08ZM",
+  "job": "造铠",
+  "lv": 9,
+  "npc": "耗 120 MP",
+  "materials": "材料f23c x1、材料8c59 x20、材料cf15 x20、材料cd5f x4、钢骑之矿 x4",
+  "img": "https://www.93moli.com.co/assets/img/item/26338.png"
+ },
+ {
+  "id": "dc98928aa9b0758b",
+  "name": "暗黑铠甲",
+  "job": "造铠",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "坎贝斯矿 x30、材料9feb x10、材料d0aa x2、钢骑之矿 x2、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21606.png"
+ },
+ {
+  "id": "e4ab3266463b1eb7",
+  "name": "暗黑之斧",
+  "job": "造斧",
+  "lv": 10,
+  "npc": "耗 120 MP",
+  "materials": "材料d80c x1、钢骑之矿 x4、材料cd5f x4、材料cf15 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26306.png"
+ },
+ {
+  "id": "814c21bcf35ea7b1",
+  "name": "白金头盔",
+  "job": "造头盔",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料43ca x3、材料07e7 x3、材料9feb x5、丝柏 x20、材料d0aa x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21495.png"
+ },
+ {
+  "id": "59060335c83aabf4",
+  "name": "鳖料理",
+  "job": "料理",
+  "lv": 10,
+  "npc": "耗 10 MP",
+  "materials": "辣椒 x20、螃蟹 x20、伊势虾 x10、海胆 x10、鳖 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26755.png"
+ },
+ {
+  "id": "bab8ec648e9bbe9b",
+  "name": "不死鸟之服",
+  "job": "制衣服",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x1、材料05ee x10、材料0652 x10、材料6f34 x10、材料69e4 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21696.png"
+ },
+ {
+  "id": "e3d7dedb92c9c8bd",
+  "name": "炽焰晶石",
+  "job": "宠物晶石",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x20、材料0826 x20、茴香 x20、七叶树 x25、材料cd5f x5",
+  "img": "https://www.93moli.com.co/assets/img/item/98155.png"
+ },
+ {
+  "id": "075032b8d7dda83b",
+  "name": "处刑斧",
+  "job": "造斧",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x2、材料788c x2、材料cd5f x2、材料d0aa x14、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20287.png"
+ },
+ {
+  "id": "6e9ee03315e157cc",
+  "name": "防身之刺",
+  "job": "造小刀",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x8、坎贝斯矿 x40、丝柏 x20、梣 x20、钢骑之矿 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21058.png"
+ },
+ {
+  "id": "2bdc1e7164c28c1c",
+  "name": "勾爪掷刀",
+  "job": "造小刀",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "朴 x20、杉 x20、丝柏 x20、材料9feb x15、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21058.png"
+ },
+ {
+  "id": "de42aa081d95a071",
+  "name": "光辉之标",
+  "job": "造投掷武器",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、单木 x20、梣 x20、丝柏 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21229.png"
+ },
+ {
+  "id": "976591695223fe75",
+  "name": "光辉之刺",
+  "job": "造小刀",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、单木 x20、梣 x20、材料9feb x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21061.png"
+ },
+ {
+  "id": "274b3b84e19b7e7e",
+  "name": "光辉之盾",
+  "job": "造盾",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料788c x5、材料9feb x20、材料d0aa x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/25086.png"
+ },
+ {
+  "id": "b94ce9a02b3f884e",
+  "name": "光辉之服",
+  "job": "制衣服",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料cd5f x5、七叶树 x20、材料69e4 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21688.png"
+ },
+ {
+  "id": "62deb487f4432f03",
+  "name": "光辉之斧",
+  "job": "造斧",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料9feb x20、梣 x20、材料cf15 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20288.png"
+ },
+ {
+  "id": "f11f9839bf0120a7",
+  "name": "光辉之弓",
+  "job": "造弓",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料cd5f x5、梣 x20、材料cf15 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20837.png"
+ },
+ {
+  "id": "73453dc2dbe4b99b",
+  "name": "光辉之剑",
+  "job": "铸剑",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、钢骑之矿 x5、七叶树 x20、梣 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20088.png"
+ },
+ {
+  "id": "3ff96d709eadd896",
+  "name": "光辉之铠",
+  "job": "造铠",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料6b07 x5、材料cd5f x5、材料d0aa x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21604.png"
+ },
+ {
+  "id": "b74e995bb3d0bf17",
+  "name": "光辉之盔",
+  "job": "造头盔",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料64cf x5、材料69e4 x20、梣 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21430.png"
+ },
+ {
+  "id": "5cdfa6cf672ee12f",
+  "name": "光辉之帽",
+  "job": "制帽子",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料64cf x5、钢骑之矿 x5、七叶树 x20、材料69e4 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21441.png"
+ },
+ {
+  "id": "4fd453da23182ce5",
+  "name": "光辉之袍",
+  "job": "制长袍",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料6b07 x5、材料cd5f x5、梣 x20、材料69e4 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21728.png"
+ },
+ {
+  "id": "b77155607f1329fb",
+  "name": "光辉之枪",
+  "job": "造枪",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、单木 x20、梣 x20、材料cf15 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20406.png"
+ },
+ {
+  "id": "e17f0f79ad9683c1",
+  "name": "光辉之鞋",
+  "job": "制鞋",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、钢骑之矿 x5、材料cd5f x5、材料69e4 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21863.png"
+ },
+ {
+  "id": "e0120a0901f53e31",
+  "name": "光辉之靴",
+  "job": "制长靴",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料3561 x1、材料64cf x5、材料9feb x20、材料d0aa x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21898.png"
+ },
+ {
+  "id": "b5e576a56f7d415e",
+  "name": "光辉之杖",
+  "job": "造杖",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料3561 x1、材料cd5f x5、丝柏 x20、梣 x20、材料9362 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20666.png"
+ },
+ {
+  "id": "9d3daa3afd8a5e65",
+  "name": "荷莱松之帽",
+  "job": "制帽子",
+  "lv": 10,
+  "npc": "耗 120 MP",
+  "materials": "材料d079 x1、钢骑之矿 x4、材料cd5f x4、赛希尔叶 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26334.png"
+ },
+ {
+  "id": "4d2529133a7e4cb0",
+  "name": "黑暗之盾",
+  "job": "造盾",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料b426 x5、材料07e7 x5、材料9feb x5、材料d0aa x3",
+  "img": "https://www.93moli.com.co/assets/img/item/25050.png"
+ },
+ {
+  "id": "859f2c4d80c2660e",
+  "name": "华丽项圈",
+  "job": "宠物项圈",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x20、材料598d x20、丝柏 x20、蓝龙之鳞 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/98165.png"
+ },
+ {
+  "id": "bb4079061a9ee320",
+  "name": "幻龙手甲",
+  "job": "宠物装甲",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料9feb x10、材料598d x10、材料69e4 x10、材料2f5b x5",
+  "img": "https://www.93moli.com.co/assets/img/item/98190.png"
+ },
+ {
+  "id": "e8cd086747aa48f3",
+  "name": "幻想铃铛",
+  "job": "宠物饰品",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料69e4 x15、丝柏 x15、梣 x15、七叶树 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/98205.png"
+ },
+ {
+  "id": "28a8ac274f1bbabf",
+  "name": "幻之匕首",
+  "job": "造小刀",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x1、材料788c x1、材料7f80 x1、梣 x20、材料d0aa x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21010.png"
+ },
+ {
+  "id": "b85aeb04d646bdce",
+  "name": "黄昏之帽",
+  "job": "制帽子",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料05ee x5、材料6f34 x5、材料598d x7、七叶树 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21441.png"
+ },
+ {
+  "id": "dc078430bde1d51d",
+  "name": "黄金鞋",
+  "job": "制鞋",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料7e6a x5、材料07e7 x5、材料d0aa x5、材料69e4 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21849.png"
+ },
+ {
+  "id": "ec0406be0f28a381",
+  "name": "将领之盔",
+  "job": "造头盔",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "坎贝斯矿 x40、材料9feb x5、材料07e7 x7、梣 x40、材料cd5f x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21452.png"
+ },
+ {
+  "id": "3822aa00ff8a499d",
+  "name": "金属重斧",
+  "job": "造斧",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料b426 x10、材料07e7 x10、杉 x20、丝柏 x20、材料d0aa x8",
+  "img": "https://www.93moli.com.co/assets/img/item/20231.png"
+ },
+ {
+  "id": "f4a873e95b66df56",
+  "name": "灵魂之服",
+  "job": "制衣服",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料6b07 x1、材料7f80 x1、材料cd5f x4、材料0652 x20、材料69e4 x15",
+  "img": "https://www.93moli.com.co/assets/img/item/21669.png"
+ },
+ {
+  "id": "fabba41ca96802d1",
+  "name": "灵魂之袍",
+  "job": "制长袍",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料05ee x10、材料0652 x10、材料6f34 x10、材料69e4 x5、材料d0aa x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21727.png"
+ },
+ {
+  "id": "4920441a6702a091",
+  "name": "龙之鞋",
+  "job": "制鞋",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "钢骑之矿 x3、材料788c x2、材料6f34 x10、材料d0aa x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21838.png"
+ },
+ {
+  "id": "fcbfa874cdee652e",
+  "name": "龙之靴",
+  "job": "制长靴",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料788c x1、钢骑之矿 x5、材料9feb x5、材料d0aa x8",
+  "img": "https://www.93moli.com.co/assets/img/item/21898.png"
+ },
+ {
+  "id": "931375ac48bc18e5",
+  "name": "乱舞",
+  "job": "造投掷武器",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x8、坎贝斯矿 x40、丝柏 x20、钢骑之矿 x1、材料cd5f x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21245.png"
+ },
+ {
+  "id": "eaa74eaf125dd0fe",
+  "name": "秘密之靴",
+  "job": "制长靴",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料0d81 x5、材料b426 x5、材料598d x5、材料d0aa x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21893.png"
+ },
+ {
+  "id": "bc66fea3813d1fb4",
+  "name": "魔弹",
+  "job": "造弓",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x4、材料9feb x6、丝柏 x20、材料d0aa x10、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20841.png"
+ },
+ {
+  "id": "73a41ae418a8cf6e",
+  "name": "破甲弩",
+  "job": "造弓",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x12、坎贝斯矿 x40、丝柏 x20、梣 x20、材料788c x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20831.png"
+ },
+ {
+  "id": "528b6a526d93bf66",
+  "name": "漆黑之铠",
+  "job": "造铠",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料2db0 x5、材料b426 x5、材料07e7 x10、材料9feb x10、材料d0aa x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21606.png"
+ },
+ {
+  "id": "04c952db51aa2842",
+  "name": "奇迹之袍",
+  "job": "制长袍",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x5、材料7f80 x1、材料acbe x10、材料598d x15、材料d0aa x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21717.png"
+ },
+ {
+  "id": "51f6419d6e57b6ed",
+  "name": "奇石步摇",
+  "job": "饰品铸造",
+  "lv": 10,
+  "npc": "耗 10 MP",
+  "materials": "梣 x20、钛矿石 x7、钢骑之矿 x2、材料5cf9 x5、材料9362 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25491.png"
+ },
+ {
+  "id": "e463985268fa59e2",
+  "name": "骑士铠甲",
+  "job": "造铠",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x5、钢骑之矿 x5、材料0d81 x20、材料9feb x10、材料d0aa x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21636.png"
+ },
+ {
+  "id": "97a42dd30fbde625",
+  "name": "青龙刀",
+  "job": "铸剑",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料0d81 x10、杉 x20、材料07e7 x10、材料9feb x10、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20046.png"
+ },
+ {
+  "id": "c4315e4368885283",
+  "name": "清新围巾",
+  "job": "宠物服装",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x5、材料0652 x10、材料43ca x10、材料69e4 x10、赤松 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/98215.png"
+ },
+ {
+  "id": "25ce5adb451e5121",
+  "name": "曲刀",
+  "job": "铸剑",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x2、材料cd5f x2、材料07e7 x10、丝柏 x20、材料d0aa x10",
+  "img": "https://www.93moli.com.co/assets/img/item/20023.png"
+ },
+ {
+  "id": "0591b64d6924def5",
+  "name": "荣耀",
+  "job": "造枪",
+  "lv": 10,
+  "npc": "耗 80 MP",
+  "materials": "坎贝斯矿 x20、钢骑之矿 x2、丝柏 x40、梣 x40、单木 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20429.png"
+ },
+ {
+  "id": "e22d5745d050b6fc",
+  "name": "三叉战戟",
+  "job": "造枪",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "赤松 x20、朴 x20、杉 x20、丝柏 x20、材料d0aa x10",
+  "img": "https://www.93moli.com.co/assets/img/item/20429.png"
+ },
+ {
+  "id": "554b7e773d48436a",
+  "name": "生命力回复药（1000）",
+  "job": "制药",
+  "lv": 10,
+  "npc": "耗 10 MP",
+  "materials": "苹果薄荷 x10、柠檬草 x10、瞿麦 x6、茴香 x8、七叶树 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/27243.png"
+ },
+ {
+  "id": "c812c1621045841e",
+  "name": "圣龙头盔",
+  "job": "造头盔",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料cd5f x4、钢骑之矿 x4、材料9feb x5、材料d0aa x5、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21452.png"
+ },
+ {
+  "id": "66d987ae63ce2159",
+  "name": "圣域之盾",
+  "job": "造盾",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "坎贝斯矿 x30、材料07e7 x6、材料9feb x6、材料788c x1、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/25050.png"
+ },
+ {
+  "id": "cabbb28e3512032b",
+  "name": "圣者之杖",
+  "job": "造杖",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x10、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20622.png"
+ },
+ {
+  "id": "26bf0bad9694298a",
+  "name": "天秤回力镖",
+  "job": "造投掷武器",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料788c x2、材料2ef9 x4、丝柏 x20、梣 x20、材料d0aa x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21245.png"
+ },
+ {
+  "id": "e29b20430e4f957b",
+  "name": "猥琐的小镰刀",
+  "job": "造斧",
+  "lv": 10,
+  "npc": "耗 80 MP",
+  "materials": "坎贝斯矿 x40、材料9feb x10、材料07e7 x10、材料b426 x10、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20231.png"
+ },
+ {
+  "id": "70aa12abf2c7ded0",
+  "name": "乌金靴",
+  "job": "制长靴",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "坎贝斯矿 x40、材料d0aa x2、材料9feb x3、梣 x30、材料64cf x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21893.png"
+ },
+ {
+  "id": "792e4dfded870437",
+  "name": "香柏环",
+  "job": "饰品铸造",
+  "lv": 10,
+  "npc": "耗 10 MP",
+  "materials": "材料9362 x1、丝柏 x20、七叶树 x20、材料9feb x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25895.png"
+ },
+ {
+  "id": "7e20130c56ce21fc",
+  "name": "星屑短杖",
+  "job": "造杖",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "梣 x20、材料9feb x15、丝柏 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20664.png"
+ },
+ {
+  "id": "f6da3526a5387060",
+  "name": "玄金剑",
+  "job": "铸剑",
+  "lv": 10,
+  "npc": "耗 80 MP",
+  "materials": "坎贝斯矿 x20、材料9feb x4、钢骑之矿 x2、丝柏 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20046.png"
+ },
+ {
+  "id": "587f6d62fe2d3109",
+  "name": "妖精之帽",
+  "job": "制帽子",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料2f5b x5、材料64cf x2、材料0652 x5、七叶树 x20、材料69e4 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21498.png"
+ },
+ {
+  "id": "0fc56415a7a7e6d0",
+  "name": "异型枪",
+  "job": "造枪",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x3、材料07e7 x10、材料9feb x10、材料d0aa x10、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20450.png"
+ },
+ {
+  "id": "a1e1183b51235076",
+  "name": "银弹",
+  "job": "炸弹转化",
+  "lv": 10,
+  "npc": "耗 10 MP",
+  "materials": "材料9feb x15、材料cf15 x12、材料9362 x8、单木 x20、材料69e4 x12",
+  "img": "https://www.93moli.com.co/assets/img/item/99529.png"
+ },
+ {
+  "id": "dd35e71e12bbb7e8",
+  "name": "英勇之杖",
+  "job": "造杖",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料d0aa x10、坎贝斯矿 x40、梣 x20、杉 x20、材料2ef9 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20622.png"
+ },
+ {
+  "id": "cdd1edd9addd3587",
+  "name": "勇者之盾",
+  "job": "造盾",
+  "lv": 10,
+  "npc": "耗 45 MP",
+  "materials": "材料cd5f x5、材料788c x3、材料0d81 x10、材料d0aa x8",
+  "img": "https://www.93moli.com.co/assets/img/item/25097.png"
+ },
+ {
+  "id": "3b0cbcb7e93fd6c3",
+  "name": "鱼翅汤",
+  "job": "料理",
+  "lv": 10,
+  "npc": "耗 10 MP",
+  "materials": "鸡蛋 x20、葱 x20、盐 x20、胡椒 x20、鱼翅 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/26745.png"
+ },
+ {
+  "id": "a777a987573f3673",
+  "name": "摘星之弓",
+  "job": "造弓",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "材料07e7 x20、杉 x20、材料9feb x10、丝柏 x20、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20831.png"
+ },
+ {
+  "id": "a02cbe2bec1d7dfd",
+  "name": "震撼弹",
+  "job": "炸弹转化",
+  "lv": 10,
+  "npc": "耗 10 MP",
+  "materials": "材料9362 x10、梣 x20、材料cd5f x2、钢骑之矿 x3、材料788c x2",
+  "img": "https://www.93moli.com.co/assets/img/item/99530.png"
+ },
+ {
+  "id": "f5455d3124eca5fe",
+  "name": "治愈回力镖",
+  "job": "造投掷武器",
+  "lv": 10,
+  "npc": "耗 60 MP",
+  "materials": "梣 x20、杉 x20、丝柏 x20、材料9feb x15",
+  "img": "https://www.93moli.com.co/assets/img/item/21235.png"
+ },
+ {
+  "id": "npc-036101ad679790e3",
+  "name": "埃因之盔",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x8、材料07e7 x6、材料9feb x6、梣 x40、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21510.png"
+ },
+ {
+  "id": "npc-54b6b464c7047c2c",
+  "name": "巴赫姆之盾",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x5、材料8c59 x4、材料9feb x6、材料d0aa x3、材料788c x2",
+  "img": "https://www.93moli.com.co/assets/img/item/25101.png"
+ },
+ {
+  "id": "f96993cb4f9fb7ad",
+  "name": "贝斯神帽",
+  "job": "制帽子",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料6b07 x1、材料2f5b x2、香草 x40、七叶树 x40、材料43ca x11",
+  "img": "https://www.93moli.com.co/assets/img/item/21511.png"
+ },
+ {
+  "id": "npc-fe0d2bb557cdadc0",
+  "name": "贝斯之帽",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料43ca x11、七叶树 x40、香草 x40、材料2f5b x2、材料6b07 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21511.png"
+ },
+ {
+  "id": "npc-0846ac1cccfad2af",
+  "name": "查堤拉之服",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x5、材料8c59 x6、材料9feb x6、材料5c69 x10、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21740.png"
+ },
+ {
+  "id": "85dd25350df089f2",
+  "name": "穿刺枪",
+  "job": "造枪",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x2、材料07e7 x13、丝柏 x40、单木 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20503.png"
+ },
+ {
+  "id": "npc-fb897b70ccaf438a",
+  "name": "达雷斯之铠",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x5、材料07e7 x10、材料8c59 x4、材料d0aa x8、材料6b07 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21739.png"
+ },
+ {
+  "id": "860fc77ab95d2bf3",
+  "name": "大木屐",
+  "job": "制鞋",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料3dab x2、单木 x40、梣 x40、材料9feb x14、材料5cf9 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21907.png"
+ },
+ {
+  "id": "1aeb3c244d8723f9",
+  "name": "调和之弓",
+  "job": "造弓",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x2、材料8c59 x4、材料9feb x3、丝柏 x40、梣 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20902.png"
+ },
+ {
+  "id": "968376d46b4ec249",
+  "name": "刚毅",
+  "job": "铸剑",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x2、材料9feb x5、材料07e7 x5、材料8c59 x4、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20109.png"
+ },
+ {
+  "id": "npc-9be6c06c170c7244",
+  "name": "刚毅",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x4、材料9feb x5、材料07e7 x5、梣 x40、材料cd5f x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20109.png"
+ },
+ {
+  "id": "c22141a8522a472d",
+  "name": "高速斧",
+  "job": "造斧",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x2、材料9feb x6、材料07e7 x8、材料8c59 x8、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20302.png"
+ },
+ {
+  "id": "773c3cea15e9b97c",
+  "name": "共鸣之袍",
+  "job": "制长袍",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料6b07 x2、材料2f5b x2、单木 x20、梣 x20、材料5c69 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21733.png"
+ },
+ {
+  "id": "0933a402f238b480",
+  "name": "海洋之服",
+  "job": "制衣服",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料3dab x2、材料8c59 x6、材料9feb x6、材料5cf9 x5、材料5c69 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21740.png"
+ },
+ {
+  "id": "03ddf7c481a99409",
+  "name": "韩式海鲜锅",
+  "job": "料理",
+  "lv": 11,
+  "npc": "耗 10 MP",
+  "materials": "鳖 x20、伊势虾 x40、螃蟹 x20、竹夹鱼 x20、材料98c5 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/26747.png"
+ },
+ {
+  "id": "73aae9ae9f636af9",
+  "name": "和平之袍",
+  "job": "制长袍",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料3dab x2、材料788c x2、单木 x40、材料9feb x13、材料69e4 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21741.png"
+ },
+ {
+  "id": "npc-b7414176c0bafa4c",
+  "name": "黑斯之盾",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x7、材料8c59 x3、材料07e7 x6、材料9feb x6、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/25100.png"
+ },
+ {
+  "id": "6f97ffb689130510",
+  "name": "红绳威铠",
+  "job": "造铠",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料3dab x2、材料8c59 x10、材料9feb x10、材料d0aa x2、材料5cf9 x13",
+  "img": "https://www.93moli.com.co/assets/img/item/21730.png"
+ },
+ {
+  "id": "npc-a2316595065be86a",
+  "name": "红线威铠",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x13、材料8c59 x10、材料9feb x10、材料d0aa x2、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21730.png"
+ },
+ {
+  "id": "4e1fa9218d4cf283",
+  "name": "幻想之服",
+  "job": "制衣服",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料2ef9 x2、材料9feb x13、单木 x40、材料5cf9 x9、材料69e4 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/21735.png"
+ },
+ {
+  "id": "npc-226fd4ca70ddc104",
+  "name": "基梅尔之弓",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料07e7 x13、材料9feb x9、梣 x40、单木 x40、材料2ef9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20903.png"
+ },
+ {
+  "id": "f2ec3672c7ccbc97",
+  "name": "基盘飞镖",
+  "job": "造投掷武器",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料2f5b x2、材料9feb x7、丝柏 x40、单木 x20、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/21252.png"
+ },
+ {
+  "id": "41373d7bee349499",
+  "name": "节制飞镖",
+  "job": "造投掷武器",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x2、材料9feb x4、材料8c59 x2、丝柏 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20107.png"
+ },
+ {
+  "id": "npc-ea58fb6ff3f35eec",
+  "name": "峻严之戟",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料07e7 x13、梣 x80、单木 x40、材料cd5f x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20503.png"
+ },
+ {
+  "id": "npc-3d81a0819ffd13c8",
+  "name": "卡夫里布长靴",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料d0aa x2、材料9feb x3、材料8c59 x3、梣 x40、材料64cf x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21902.png"
+ },
+ {
+  "id": "npc-ec0a6aaca1dd446c",
+  "name": "柯特尔手杖",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x3、材料9feb x3、丝柏 x40、梣 x20、材料cd5f x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20707.png"
+ },
+ {
+  "id": "npc-33c2f50b9ee730f9",
+  "name": "克弗特之服",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x9、材料9feb x13、材料69e4 x20、单木 x40、材料2ef9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21735.png"
+ },
+ {
+  "id": "npc-6adf63470223a745",
+  "name": "克瑟多尔匕首",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料07e7 x2、材料9feb x5、单木 x40、梣 x40、材料cd5f x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20106.png"
+ },
+ {
+  "id": "3d99e27875147348",
+  "name": "灵力头盔",
+  "job": "造头盔",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料3dab x2、材料07e7 x6、材料9feb x6、梣 x40、材料5cf9 x9",
+  "img": "https://www.93moli.com.co/assets/img/item/21510.png"
+ },
+ {
+  "id": "npc-4c16ca21a9bec359",
+  "name": "马尔库特之星",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料9feb x3、丝柏 x40、梣 x40、单木 x40、材料cd5f x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20708.png"
+ },
+ {
+  "id": "npc-407709216b5dc15e",
+  "name": "纳西尔之剑",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x5、材料9feb x4、钢骑之矿 x2、丝柏 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20103.png"
+ },
+ {
+  "id": "npc-baef7b8fe37066f6",
+  "name": "努恩赤瓦匕首",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x3、材料9feb x4、丝柏 x40、梣 x40、材料cd5f x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21102.png"
+ },
+ {
+  "id": "npc-f36d1fd30ad76c6b",
+  "name": "佩典特之枪",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料9feb x9、钢骑之矿 x2、丝柏 x40、梣 x40、单木 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20502.png"
+ },
+ {
+  "id": "db311054b2956bca",
+  "name": "破灭刀",
+  "job": "造小刀",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、材料8c59 x4、材料9feb x3、丝柏 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/21102.png"
+ },
+ {
+  "id": "npc-0e95c7fa98b75910",
+  "name": "荣耀之斧",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x3、材料07e7 x10、材料b426 x9、梣 x40、材料cd5f x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20303.png"
+ },
+ {
+  "id": "63572c3c87e159db",
+  "name": "神官帽",
+  "job": "制帽子",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料64cf x2、材料2ef9 x2、香草 x40、茴香 x40、材料69e4 x16",
+  "img": "https://www.93moli.com.co/assets/img/item/21507.png"
+ },
+ {
+  "id": "npc-f3c4ad2e632e358d",
+  "name": "神官帽",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料69e4 x16、材料64cf x2、茴香 x40、香草 x40、材料2ef9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21507.png"
+ },
+ {
+  "id": "186de5e4cb61e43d",
+  "name": "生命力回复药（1400）",
+  "job": "制药",
+  "lv": 11,
+  "npc": "耗 10 MP",
+  "materials": "七叶树 x10、茴香 x10、瞿麦 x20、桃木 x20、井底蛙 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26363.png"
+ },
+ {
+  "id": "6055ea617e61b1ff",
+  "name": "试力鞋",
+  "job": "制长靴",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料3dab x2、材料8c59 x14、梣 x40、材料07e7 x15、材料5cf9 x8",
+  "img": "https://www.93moli.com.co/assets/img/item/21906.png"
+ },
+ {
+  "id": "61d62f3f7b204aba",
+  "name": "守护铠甲",
+  "job": "造铠",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料6b07 x2、材料d0aa x8、材料8c59 x4、材料07e7 x10、材料5cf9 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/21739.png"
+ },
+ {
+  "id": "66bb44b496d46356",
+  "name": "守护之鞋",
+  "job": "制鞋",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料2ef9 x2、材料8c59 x3、材料9feb x8、材料07e7 x8、材料5c69 x3",
+  "img": "https://www.93moli.com.co/assets/img/item/21903.png"
+ },
+ {
+  "id": "npc-a5d22022c828c4ab",
+  "name": "特斯派克长靴",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x8、材料07e7 x15、材料8c59 x14、梣 x40、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21906.png"
+ },
+ {
+  "id": "npc-cb64223c1fc733a9",
+  "name": "提法雷特之弓",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x4、材料9feb x3、丝柏 x40、梣 x20、材料cd5f x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20902.png"
+ },
+ {
+  "id": "03b8bab6d222d15f",
+  "name": "痛击枪",
+  "job": "造枪",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x2、材料9feb x9、丝柏 x40、单木 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20502.png"
+ },
+ {
+  "id": "d1b0f868266541d7",
+  "name": "突猛盾",
+  "job": "造盾",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料3dab x2、材料8c59 x3、材料9feb x6、材料07e7 x6、材料5cf9 x7",
+  "img": "https://www.93moli.com.co/assets/img/item/25100.png"
+ },
+ {
+  "id": "npc-af260550546c41c1",
+  "name": "瓦加兹拉之袍",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料9feb x13、材料69e4 x10、单木 x40、材料3dab x2、材料788c x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21741.png"
+ },
+ {
+  "id": "7147c7de15111ed1",
+  "name": "弯勾剑",
+  "job": "铸剑",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "钢骑之矿 x2、材料9feb x4、材料8c59 x5、梣 x40、丝柏 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20103.png"
+ },
+ {
+  "id": "0cbb927adf4843cd",
+  "name": "弯勾剑",
+  "job": "铸剑",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料deae x10、材料9ee4 x10、材料5cf9 x7、材料0d81 x7、赤松 x20",
+  "img": "https://www.93moli.com.co/assets/img/item/20103.png"
+ },
+ {
+  "id": "f94e50bfdafc8411",
+  "name": "王者之手",
+  "job": "造杖",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、材料9feb x3、材料8c59 x3、丝柏 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20707.png"
+ },
+ {
+  "id": "npc-0249da1145f7376c",
+  "name": "辛帕托雷之袍",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5c69 x10、单木 x20、梣 x20、材料2f5b x2、材料6b07 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21733.png"
+ },
+ {
+  "id": "e7b6aa6de48e4019",
+  "name": "星锤杖",
+  "job": "造杖",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x1、材料9feb x3、单木 x40、丝柏 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20708.png"
+ },
+ {
+  "id": "cc0d587c5686eb08",
+  "name": "幸运靴",
+  "job": "制长靴",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料64cf x2、材料8c59 x3、材料9feb x3、材料d0aa x2、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/21902.png"
+ },
+ {
+  "id": "5a12795ec2a1bd2f",
+  "name": "凶残刀",
+  "job": "造小刀",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x2、材料07e7 x2、材料9feb x5、单木 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20106.png"
+ },
+ {
+  "id": "npc-d36829e4f74d8b85",
+  "name": "修萨梅克回力镖",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x2、材料9feb x4、丝柏 x40、梣 x40、材料cd5f x2",
+  "img": "https://www.93moli.com.co/assets/img/item/20107.png"
+ },
+ {
+  "id": "npc-1659d82b04ee0c19",
+  "name": "耶索德回力镖",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料9feb x7、丝柏 x40、梣 x40、单木 x40、材料2f5b x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21252.png"
+ },
+ {
+  "id": "npc-f7ce950b96afc512",
+  "name": "尤德之鞋",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x20、材料9feb x14、单木 x40、梣 x40、材料3dab x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21907.png"
+ },
+ {
+  "id": "8960724c24479b1d",
+  "name": "月之弓",
+  "job": "造弓",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料2ef9 x2、材料07e7 x13、材料9feb x9、单木 x40、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20903.png"
+ },
+ {
+  "id": "npc-2b9cd20c32eb4b39",
+  "name": "扎伊洛之鞋",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料07e7 x8、材料8c59 x3、材料9feb x8、材料5c69 x3、材料2ef9 x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21903.png"
+ },
+ {
+  "id": "8658d3bf16ec9f42",
+  "name": "正义头盔",
+  "job": "造头盔",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料788c x2、材料9feb x5、材料07e7 x7、单木 x40、材料5cf9 x10",
+  "img": "https://www.93moli.com.co/assets/img/item/21506.png"
+ },
+ {
+  "id": "npc-e4d65908df56cc0c",
+  "name": "正义之盔",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料5cf9 x10、材料07e7 x7、材料9feb x5、单木 x40、材料788c x2",
+  "img": "https://www.93moli.com.co/assets/img/item/21506.png"
+ },
+ {
+  "id": "npc-a70e0714b95d0633",
+  "name": "智慧之斧",
+  "job": "NPC加工",
+  "lv": 11,
+  "npc": "",
+  "materials": "材料8c59 x8、材料9feb x6、材料07e7 x8、钢骑之矿 x2、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20302.png"
+ },
+ {
+  "id": "38f7fe56d090f511",
+  "name": "重击斧",
+  "job": "造斧",
+  "lv": 11,
+  "npc": "耗 60 MP",
+  "materials": "材料cd5f x2、材料07e7 x10、材料b426 x9、材料8c59 x3、梣 x40",
+  "img": "https://www.93moli.com.co/assets/img/item/20303.png"
+ },
+ {
+  "id": "634b886e1a438a1d",
+  "name": "重型防御盾",
+  "job": "造盾",
+  "lv": 11,
+  "npc": "耗 45 MP",
+  "materials": "材料788c x2、材料8c59 x4、材料9feb x6、材料d0aa x3、材料5cf9 x5",
+  "img": "https://www.93moli.com.co/assets/img/item/25101.png"
+ },
+ {
+  "id": "npc-5083d4f583cbb310",
+  "name": "暗铁毒杀飞刀",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x50、材料fa86 x50、努恩赤瓦匕首 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21072.png"
+ },
+ {
+  "id": "npc-6c1a724a10699af5",
+  "name": "暗铁毒杀斧",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x50、材料fa86 x50、智慧之斧 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20301.png"
+ },
+ {
+  "id": "npc-ade8f340f9c0e7e3",
+  "name": "封魔之眼",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x50、材料fa86 x50、佩典特之枪 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26310.png"
+ },
+ {
+  "id": "npc-c404f985b72393d5",
+  "name": "古木雕文弓",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x20、材料fa86 x80、提法雷特之弓 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20872.png"
+ },
+ {
+  "id": "npc-522d97b68054e718",
+  "name": "金丝软帽",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料fa86 x20、材料0afc x60、贝斯之帽 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21470.png"
+ },
+ {
+  "id": "npc-94506768de34d6b1",
+  "name": "蓝水晶战铠",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x60、材料0afc x20、红线威铠 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21639.png"
+ },
+ {
+  "id": "npc-7b2e3ae3eccb2f60",
+  "name": "蓝水晶战袍",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料fa86 x40、材料0afc x40、辛帕托雷之袍 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21726.png"
+ },
+ {
+  "id": "npc-5be48cdc3dcb753e",
+  "name": "蓝水晶战靴",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x30、材料0afc x50、卡夫里布长靴 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21839.png"
+ },
+ {
+  "id": "npc-c4deabc502e1a357",
+  "name": "魔能奥利哈钢盾",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、巴赫姆之盾 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25081.png"
+ },
+ {
+  "id": "npc-e8d9c0bdfebc6594",
+  "name": "魔能奥利哈钢铠",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、达雷斯之铠 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21641.png"
+ },
+ {
+  "id": "npc-f8f690c2ec7c5fec",
+  "name": "魔能飞刀",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、克瑟多尔匕首 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21095.png"
+ },
+ {
+  "id": "npc-3a5465cf58c7aac6",
+  "name": "魔能斧",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、荣耀之斧 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26307.png"
+ },
+ {
+  "id": "npc-0ddb3ee29e1d917e",
+  "name": "魔能弓",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、基梅尔之弓 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20892.png"
+ },
+ {
+  "id": "npc-a18f5749a505ca2c",
+  "name": "魔能回力镖",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、修萨梅克回力镖 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26321.png"
+ },
+ {
+  "id": "npc-6dcc3af07f5d912a",
+  "name": "魔能剑",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、刚毅 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20100.png"
+ },
+ {
+  "id": "npc-3636fb4bd6a2688c",
+  "name": "魔能潜力之袍",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、瓦加兹拉之袍 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21715.png"
+ },
+ {
+  "id": "npc-08b68024a224c8d3",
+  "name": "魔能枪",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、峻严之戟 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26311.png"
+ },
+ {
+  "id": "npc-fbe0b41c555518f1",
+  "name": "魔能软帽",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、神官帽 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21464.png"
+ },
+ {
+  "id": "npc-ac6342194993803c",
+  "name": "魔能软鞋",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、尤德之鞋 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21867.png"
+ },
+ {
+  "id": "npc-dbf1287fe9a1b262",
+  "name": "魔能心眼外套",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、克弗特之服 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21698.png"
+ },
+ {
+  "id": "npc-59fe6367eebf85d1",
+  "name": "魔能战盔",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、埃因之盔 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21496.png"
+ },
+ {
+  "id": "npc-9a1cf56f339be013",
+  "name": "魔能长统靴",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、特斯派克长靴 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26350.png"
+ },
+ {
+  "id": "npc-e9b2494e5e0602c8",
+  "name": "魔能仗",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料20e8 x75、马尔库特之星 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20640.png"
+ },
+ {
+  "id": "npc-4f0d93af49bf252a",
+  "name": "魔王子角",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x40、材料0afc x40、正义之盔 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21484.png"
+ },
+ {
+  "id": "npc-51b58da1500a2451",
+  "name": "曙光骑士纹章盾",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x30、材料fa86 x30、材料0afc x30、黑斯之盾 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25089.png"
+ },
+ {
+  "id": "npc-245aa14646e0c903",
+  "name": "眩光",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x20、材料fa86 x80、耶索德回力镖 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21218.png"
+ },
+ {
+  "id": "npc-96736cae759d9fe8",
+  "name": "血色护服",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料fa86 x10、材料0afc x70、查堤拉之服 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21660.png"
+ },
+ {
+  "id": "npc-4982f1e8c0dfa7b2",
+  "name": "血色皮鞋",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料fa86 x20、材料0afc x60、扎伊洛之鞋 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21900.png"
+ },
+ {
+  "id": "npc-4e84649dbfd1c3a3",
+  "name": "迅捷利刃",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x50、材料fa86 x50、纳西尔之剑 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20104.png"
+ },
+ {
+  "id": "npc-d4aa53bcbc99c718",
+  "name": "月光之轮",
+  "job": "NPC加工",
+  "lv": 12,
+  "npc": "",
+  "materials": "材料6470 x20、材料fa86 x80、柯特尔手杖 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20614.png"
+ },
+ {
+  "id": "npc-a03ee78da2a3add0",
+  "name": "埃洛姆精致法杖",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "月光之轮 x1、魔能仗 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20654.png"
+ },
+ {
+  "id": "npc-19029911af2be824",
+  "name": "埃洛姆精致飞刀",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "暗铁毒杀飞刀 x1、魔能飞刀 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21081.png"
+ },
+ {
+  "id": "npc-673918e13159ebeb",
+  "name": "埃洛姆精致回力镖",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "眩光 x1、魔能回力镖 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21232.png"
+ },
+ {
+  "id": "npc-2ba5f95458c4e099",
+  "name": "埃洛姆精致皮帽",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "金丝软帽 x1、魔能软帽 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21464.png"
+ },
+ {
+  "id": "npc-721e912350bf9de8",
+  "name": "埃洛姆精致软鞋",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "血色皮鞋 x1、魔能软鞋 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21806.png"
+ },
+ {
+  "id": "npc-260d89fb9c8ce1b9",
+  "name": "埃洛姆精致塔盾",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "曙光骑士纹章盾 x1、魔能奥利哈钢盾 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/25021.png"
+ },
+ {
+  "id": "npc-c42c9beab62c9d39",
+  "name": "埃洛姆精致头盔",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "魔王子角 x1、魔能战盔 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21478.png"
+ },
+ {
+  "id": "npc-0d5eba257929311a",
+  "name": "埃洛姆精致外衣",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "血色护服 x1、魔能心眼外套 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21697.png"
+ },
+ {
+  "id": "npc-736113d2cf606c15",
+  "name": "埃洛姆精致战斧",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "暗铁毒杀斧 x1、魔能斧 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/26307.png"
+ },
+ {
+  "id": "npc-d07d18d8c345cd85",
+  "name": "埃洛姆精致战剑",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "迅捷利刃 x1、魔能剑 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20067.png"
+ },
+ {
+  "id": "npc-edf0598e50d5a9f7",
+  "name": "埃洛姆精致长弓",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "古木雕文弓 x1、魔能弓 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20843.png"
+ },
+ {
+  "id": "npc-835e263b4761f035",
+  "name": "埃洛姆精致长袍",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "蓝水晶战袍 x1、魔能潜力之袍 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21720.png"
+ },
+ {
+  "id": "npc-8e196de4207059cd",
+  "name": "埃洛姆精致长枪",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "封魔之眼 x1、魔能枪 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/20455.png"
+ },
+ {
+  "id": "npc-5f27109fcd8f3298",
+  "name": "埃洛姆精致长靴",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "蓝水晶战靴 x1、魔能长统靴 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21831.png"
+ },
+ {
+  "id": "npc-b43cf7ad711b71dd",
+  "name": "埃洛姆精致重铠",
+  "job": "NPC加工",
+  "lv": 13,
+  "npc": "",
+  "materials": "蓝水晶战铠 x1、魔能奥利哈钢铠 x1",
+  "img": "https://www.93moli.com.co/assets/img/item/21604.png"
+ }
 ]
